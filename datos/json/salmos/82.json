@@ -1,0 +1,40 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 82,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/82",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Salmo de Asaph. Dios está en la reunión de los dioses; en medio de los dioses juzga."
+  },
+  {
+   "versiculo": 2,
+   "texto": "¿Hasta cuándo juzgaréis injustamente, y aceptaréis las personas de los impíos? (Selah.)"
+  },
+  {
+   "versiculo": 3,
+   "texto": "Defended al pobre y al huérfano; haced justicia al afligido y al necesitado."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Librad al afligido y al necesitado; libradlo de mano de los impíos."
+  },
+  {
+   "versiculo": 5,
+   "texto": "No saben, no entienden, andan en tinieblas; vacilan todos los cimientos de la tierra."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Yo dije; Vosotros sois dioses, y hijos todos vosotros del Altísimo."
+  },
+  {
+   "versiculo": 7,
+   "texto": "Sin embargo como hombres moriréis, y caeréis como cualquiera de los tiranos."
+  },
+  {
+   "versiculo": 8,
+   "texto": "Levántate, oh Dios, juzga la tierra; porque tú heredarás en todas las gentes."
+  }
+ ]
+}

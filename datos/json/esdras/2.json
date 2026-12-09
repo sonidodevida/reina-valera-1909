@@ -1,0 +1,288 @@
+{
+ "libro": "Esdras",
+ "id": "EZR",
+ "capitulo": 2,
+ "escuchar": "https://sonidodevida.com/biblia/esdras/2",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Y estos son los hijos de la provincia que subieron de la cautividad, de la transmigración que Nabucodonosor rey de Babilonia hizo traspasar a Babilonia, y que volvieron a Jerusalem y a Judá, cada uno a su ciudad;"
+  },
+  {
+   "versiculo": 2,
+   "texto": "Los cuales vinieron con Zorobabel, Jesuá, Nehemías, Seraías, Reelaías, Mardochêo, Bilsán, Mispar, Bigvai, Rehum y Baana. La cuenta de los hombres del pueblo de Israel;"
+  },
+  {
+   "versiculo": 3,
+   "texto": "Los hijos de Paros, dos mil ciento setenta y dos;"
+  },
+  {
+   "versiculo": 4,
+   "texto": "Los hijos de Sefatías, trescientos setenta y dos;"
+  },
+  {
+   "versiculo": 5,
+   "texto": "Los hijos de Ara, setecientos setenta y cinco;"
+  },
+  {
+   "versiculo": 6,
+   "texto": "Los hijos de Pahath-moab, de los hijos de Josué y de Joab, dos mil ochocientos y doce;"
+  },
+  {
+   "versiculo": 7,
+   "texto": "Los hijos de Elam, mil doscientos cincuenta y cuatro;"
+  },
+  {
+   "versiculo": 8,
+   "texto": "Los hijos de Zattu, novecientos cuarenta y cinco;"
+  },
+  {
+   "versiculo": 9,
+   "texto": "Los hijos de Zacai, setecientos y sesenta;"
+  },
+  {
+   "versiculo": 10,
+   "texto": "Los hijos de Bani, seiscientos cuarenta y dos;"
+  },
+  {
+   "versiculo": 11,
+   "texto": "Los hijos de Bebai, seiscientos veinte y tres;"
+  },
+  {
+   "versiculo": 12,
+   "texto": "Los hijos de Azgad, mil doscientos veinte y dos;"
+  },
+  {
+   "versiculo": 13,
+   "texto": "Los hijos de Adonicam, seiscientos sesenta y seis;"
+  },
+  {
+   "versiculo": 14,
+   "texto": "Los hijos de Bigvai, dos mil cincuenta y seis;"
+  },
+  {
+   "versiculo": 15,
+   "texto": "Los hijos de Adin, cuatrocientos cincuenta y cuatro;"
+  },
+  {
+   "versiculo": 16,
+   "texto": "Los hijos de Ater, de Ezequías, noventa y ocho;"
+  },
+  {
+   "versiculo": 17,
+   "texto": "Los hijos de Besai, trescientos veinte y tres;"
+  },
+  {
+   "versiculo": 18,
+   "texto": "Los hijos de Jora, ciento y doce;"
+  },
+  {
+   "versiculo": 19,
+   "texto": "Los hijos de Hasum, doscientos veinte y tres;"
+  },
+  {
+   "versiculo": 20,
+   "texto": "Los hijos de Gibbar, noventa y cinco;"
+  },
+  {
+   "versiculo": 21,
+   "texto": "Los hijos de Beth-lehem, ciento veinte y tres;"
+  },
+  {
+   "versiculo": 22,
+   "texto": "Los hombres de Netofá, cincuenta y seis;"
+  },
+  {
+   "versiculo": 23,
+   "texto": "Los hombres de Anathoth, ciento veinte y ocho;"
+  },
+  {
+   "versiculo": 24,
+   "texto": "Los hijos de Asmaveth, cuarenta y dos;"
+  },
+  {
+   "versiculo": 25,
+   "texto": "Los hijos de Quiriath-jearim, Cefira, y Beeroth, setecientos cuarenta y tres;"
+  },
+  {
+   "versiculo": 26,
+   "texto": "Los hijos de Rama y Gabaa, seiscientos veinte y uno;"
+  },
+  {
+   "versiculo": 27,
+   "texto": "Los hombres de Michmas, ciento veinte y dos;"
+  },
+  {
+   "versiculo": 28,
+   "texto": "Los hombres de Beth-el y Hai, doscientos veinte y tres;"
+  },
+  {
+   "versiculo": 29,
+   "texto": "Los hijos de Nebo, cincuenta y dos;"
+  },
+  {
+   "versiculo": 30,
+   "texto": "Los hijos de Magbis, ciento cincuenta y seis;"
+  },
+  {
+   "versiculo": 31,
+   "texto": "Los hijos del otro Elam, mil doscientos cincuenta y cuatro;"
+  },
+  {
+   "versiculo": 32,
+   "texto": "Los hijos de Harim, trescientos y veinte;"
+  },
+  {
+   "versiculo": 33,
+   "texto": "Los hijos de Lod, Hadid, y Ono, setecientos veinte y cinco;"
+  },
+  {
+   "versiculo": 34,
+   "texto": "Los hijos de Jericó, trescientos cuarenta y cinco;"
+  },
+  {
+   "versiculo": 35,
+   "texto": "Los hijos de Senaa, tres mil seiscientos y treinta;"
+  },
+  {
+   "versiculo": 36,
+   "texto": "Los sacerdotes; los hijos de Jedaía, de la casa de Jesuá, novecientos setenta y tres;"
+  },
+  {
+   "versiculo": 37,
+   "texto": "Los hijos de Immer, mil cincuenta y dos;"
+  },
+  {
+   "versiculo": 38,
+   "texto": "Los hijos de Pashur, mil doscientos cuarenta y siete;"
+  },
+  {
+   "versiculo": 39,
+   "texto": "Los hijos de Harim, mil diez y siete."
+  },
+  {
+   "versiculo": 40,
+   "texto": "Los Levitas; los hijos de Jesuá y de Cadmiel, de los hijos de Odovías, setenta y cuatro."
+  },
+  {
+   "versiculo": 41,
+   "texto": "Los cantores; los hijos de Asaph, ciento veinte y ocho."
+  },
+  {
+   "versiculo": 42,
+   "texto": "Los hijos de los porteros; los hijos de Sallum, los hijos de Ater, los hijos de Talmón, los hijos de Accub, los hijos de Hatita, los hijos de Sobai; en todos, ciento treinta y nueve."
+  },
+  {
+   "versiculo": 43,
+   "texto": "Los Nethineos; los hijos de Siha, los hijos de Hasufa, los hijos de Thabaoth,"
+  },
+  {
+   "versiculo": 44,
+   "texto": "Los hijos de Chêros, los hijos de Siaa, los hijos de Phadón;"
+  },
+  {
+   "versiculo": 45,
+   "texto": "Los hijos de Lebana, los hijos de Hagaba, los hijos de Accub;"
+  },
+  {
+   "versiculo": 46,
+   "texto": "Los hijos de Hagab, los hijos de Samlai, los hijos de Hanán;"
+  },
+  {
+   "versiculo": 47,
+   "texto": "Los hijos de Giddel, los hijos de Gaher, los hijos de Reaía;"
+  },
+  {
+   "versiculo": 48,
+   "texto": "Los hijos de Resin, los hijos de Necoda, los hijos de Gazam;"
+  },
+  {
+   "versiculo": 49,
+   "texto": "Los hijos de Uzza, los hijos de Phasea, los hijos de Besai;"
+  },
+  {
+   "versiculo": 50,
+   "texto": "Los hijos de Asena, los hijos de Meunim, los hijos de Nefusim;"
+  },
+  {
+   "versiculo": 51,
+   "texto": "Los hijos de Bacbuc, los hijos de Hacusa, los hijos de Harhur;"
+  },
+  {
+   "versiculo": 52,
+   "texto": "Los hijos de Basluth, los hijos de Mehida, los hijos de Harsa;"
+  },
+  {
+   "versiculo": 53,
+   "texto": "Los hijos de Barcos, los hijos de Sisera, los hijos de Thema;"
+  },
+  {
+   "versiculo": 54,
+   "texto": "Los hijos de Nesía, los hijos de Hatifa."
+  },
+  {
+   "versiculo": 55,
+   "texto": "Los hijos de los siervos de Salomón; los hijos de Sotai, los hijos de Sofereth, los hijos de Peruda;"
+  },
+  {
+   "versiculo": 56,
+   "texto": "Los hijos de Jaala, los hijos de Darcón, los hijos de Giddel;"
+  },
+  {
+   "versiculo": 57,
+   "texto": "Los hijos de Sefatías, los hijos de Hatil, los hijos de Phochêreth-hassebaim, los hijos de Ami."
+  },
+  {
+   "versiculo": 58,
+   "texto": "Todos los Nethineos, y hijos de los siervos de Salomón, trescientos noventa y dos."
+  },
+  {
+   "versiculo": 59,
+   "texto": "Y estos fueron los que subieron de Tel-mela, Tel-harsa, Chêrub, Addan, e Immer, los cuales no pudieron mostrar la casa de sus padres, ni su linaje, si eran de Israel;"
+  },
+  {
+   "versiculo": 60,
+   "texto": "Los hijos de Delaía, los hijos de Tobías, los hijos de Necoda, seiscientos cincuenta y dos."
+  },
+  {
+   "versiculo": 61,
+   "texto": "Y de los hijos de los sacerdotes; los hijos de Abaía, los hijos de Cos, los hijos de Barzillai, el cual tomó mujer de las hijas de Barzillai Galaadita, y fue llamado del nombre de ellas."
+  },
+  {
+   "versiculo": 62,
+   "texto": "Estos buscaron su registro de genealogías, y no fue hallado; y fueron echados del sacerdocio."
+  },
+  {
+   "versiculo": 63,
+   "texto": "Y el Tirsatha les dijo que no comiesen de las cosas más santas, hasta que hubiese sacerdote con Urim y Thummim."
+  },
+  {
+   "versiculo": 64,
+   "texto": "Toda la congregación, unida como un solo hombre, era de cuarenta y dos mil trescientos y sesenta,"
+  },
+  {
+   "versiculo": 65,
+   "texto": "Sin sus siervos y siervas, los cuales eran siete mil trescientos treinta y siete; y tenían doscientos cantores y cantoras."
+  },
+  {
+   "versiculo": 66,
+   "texto": "Sus caballos eran setecientos treinta y seis; sus mulos, doscientos cuarenta y cinco;"
+  },
+  {
+   "versiculo": 67,
+   "texto": "Sus camellos, cuatrocientos treinta y cinco; asnos, seis mil setecientos y veinte."
+  },
+  {
+   "versiculo": 68,
+   "texto": "Y algunos de los cabezas de los padres, cuando vinieron a la casa de Jehová la cual estaba en Jerusalem, ofrecieron voluntariamente para la casa de Dios, para levantarla en su asiento."
+  },
+  {
+   "versiculo": 69,
+   "texto": "Según sus fuerzas dieron al tesorero de la obra sesenta y un mil dracmas de oro, y cinco mil libras de plata, y cien túnicas sacerdotales."
+  },
+  {
+   "versiculo": 70,
+   "texto": "Y habitaron los sacerdotes, y los Levitas, y los del pueblo, y los cantores, y los porteros y los Nethineos, en sus ciudades; y todo Israel en sus ciudades."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 112,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/112",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Aleluya. Bienaventurado el hombre que teme a Jehová, y en sus mandamientos se deleita en gran manera."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Su semilla será poderosa en la tierra; la generación de los rectos será bendita."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Hacienda y riquezas hay en su casa; y su justicia permanece para siempre."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Resplandeció en las tinieblas luz a los rectos; es clemente, y misericordioso, y justo."
+  },
+  {
+   "versiculo": 5,
+   "texto": "El hombre de bien tiene misericordia y presta; gobierna sus cosas con juicio."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Por lo cual no resbalará para siempre; en memoria eterna será el justo."
+  },
+  {
+   "versiculo": 7,
+   "texto": "De mala fama no tendrá temor; su corazón está preparado, confiado en Jehová."
+  },
+  {
+   "versiculo": 8,
+   "texto": "Asentado está su corazón, no temerá, hasta que vea en sus enemigos su deseo."
+  },
+  {
+   "versiculo": 9,
+   "texto": "Esparce, da a los pobres; su justicia permanece para siempre; su cuerno será ensalzado en gloria."
+  },
+  {
+   "versiculo": 10,
+   "texto": "Verálo el impío, y se despechará; crujirá los dientes, y se repudrirá; perecerá el deseo de los impíos."
+  }
+ ]
+}

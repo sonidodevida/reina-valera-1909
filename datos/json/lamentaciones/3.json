@@ -1,0 +1,272 @@
+{
+ "libro": "Lamentaciones",
+ "id": "LAM",
+ "capitulo": 3,
+ "escuchar": "https://sonidodevida.com/biblia/lamentaciones/3",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Yo soy el hombre que ha visto aflicción en la vara de su enojo."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Me guió y me llevó en tinieblas, pero no en luz."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Ciertamente contra mí volvió y revolvió su mano todo el día."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Hizo envejecer mi carne y mi piel; quebrantó mis huesos."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Edificó contra mí, y me cercó de tósigo y de trabajo."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Me asentó en oscuridades, como los ya muertos de mucho tiempo."
+  },
+  {
+   "versiculo": 7,
+   "texto": "Me cercó por todos lados, y no puedo salir; agravó mis grilletes."
+  },
+  {
+   "versiculo": 8,
+   "texto": "Aun cuando clamé y dí voces, cerro los oídos a mi oración."
+  },
+  {
+   "versiculo": 9,
+   "texto": "Cercó mis caminos con piedra tajada, torció mis senderos."
+  },
+  {
+   "versiculo": 10,
+   "texto": "Como oso que acecha fue para mí, como león en escondrijos."
+  },
+  {
+   "versiculo": 11,
+   "texto": "Torció mis caminos, y me despedazó; me tornó asolado."
+  },
+  {
+   "versiculo": 12,
+   "texto": "Su arco entesó, y me puso como blanco a la flecha."
+  },
+  {
+   "versiculo": 13,
+   "texto": "Hizo entrar en mis riñones las flechas de su carcaj."
+  },
+  {
+   "versiculo": 14,
+   "texto": "Fui burla a todo mi pueblo, canción de ellos todos los días."
+  },
+  {
+   "versiculo": 15,
+   "texto": "Me hartó de amarguras, Me embriagó de ajenjos."
+  },
+  {
+   "versiculo": 16,
+   "texto": "Me quebró los dientes con cascajo, me cubrió de ceniza."
+  },
+  {
+   "versiculo": 17,
+   "texto": "Y mi alma se alejó de la paz, olvidéme del bien."
+  },
+  {
+   "versiculo": 18,
+   "texto": "Y dije; Pereció mi fortaleza, y mi esperanza de Jehová."
+  },
+  {
+   "versiculo": 19,
+   "texto": "Acuérdate de mi aflicción y de mi abatimiento, del ajenjo y de la hiel."
+  },
+  {
+   "versiculo": 20,
+   "texto": "Tendrálo aún en memoria mi alma, porque en mí está humillada."
+  },
+  {
+   "versiculo": 21,
+   "texto": "Esto reduciré a mi corazón, por lo cual esperaré."
+  },
+  {
+   "versiculo": 22,
+   "texto": "Es por la misericordia de Jehová que no somos consumidos, porque nunca decayeron sus misericordias."
+  },
+  {
+   "versiculo": 23,
+   "texto": "Nuevas son cada mañana; grande es tu fidelidad."
+  },
+  {
+   "versiculo": 24,
+   "texto": "Mi parte es Jehová, dijo mi alma: por tanto en él esperaré."
+  },
+  {
+   "versiculo": 25,
+   "texto": "Bueno es Jehová a los que en él esperan, al alma que le buscare."
+  },
+  {
+   "versiculo": 26,
+   "texto": "Bueno es esperar callando en la salvación de Jehová."
+  },
+  {
+   "versiculo": 27,
+   "texto": "Bueno es al hombre, si llevare el yugo desde su mocedad."
+  },
+  {
+   "versiculo": 28,
+   "texto": "Sentaráse solo, y callará, porque lo llevó sobre sí."
+  },
+  {
+   "versiculo": 29,
+   "texto": "Pondrá su boca en el polvo, por si quizá hay esperanza."
+  },
+  {
+   "versiculo": 30,
+   "texto": "Dará la mejilla al que le hiriere; hartaráse de deshonra."
+  },
+  {
+   "versiculo": 31,
+   "texto": "Porque el Señor no desechará para siempre;"
+  },
+  {
+   "versiculo": 32,
+   "texto": "Antes si afligiere, también se compadecerá según la multitud de sus misericordias."
+  },
+  {
+   "versiculo": 33,
+   "texto": "Porque no aflige ni congoja de su corazón a los hijos de los hombres."
+  },
+  {
+   "versiculo": 34,
+   "texto": "Desmenuzar bajo de sus pies todos los encarcelados de la tierra,"
+  },
+  {
+   "versiculo": 35,
+   "texto": "Hacer apartar el derecho del hombre ante la presencia del Altísimo,"
+  },
+  {
+   "versiculo": 36,
+   "texto": "Trastornar al hombre en su causa, el Señor no lo sabe."
+  },
+  {
+   "versiculo": 37,
+   "texto": "¿Quién será aquel que diga, que vino algo que el Señor no mandó?"
+  },
+  {
+   "versiculo": 38,
+   "texto": "¿De la boca del Altísimo no saldrá malo y bueno?"
+  },
+  {
+   "versiculo": 39,
+   "texto": "¿Por qué murmura el hombre viviente, el hombre en su pecado?"
+  },
+  {
+   "versiculo": 40,
+   "texto": "Escudriñemos nuestros caminos, y busquemos, y volvámonos a Jehová."
+  },
+  {
+   "versiculo": 41,
+   "texto": "Levantemos nuestros corazones con las manos a Dios en los cielos."
+  },
+  {
+   "versiculo": 42,
+   "texto": "Nosotros nos hemos rebelado, y fuimos desleales; tú no perdonaste."
+  },
+  {
+   "versiculo": 43,
+   "texto": "Desplegaste la ira, y nos perseguiste; mataste, no perdonaste."
+  },
+  {
+   "versiculo": 44,
+   "texto": "Te cubriste de nube, porque no pasase la oración nuestra."
+  },
+  {
+   "versiculo": 45,
+   "texto": "Raedura y abominación nos tornaste en medio de los pueblos."
+  },
+  {
+   "versiculo": 46,
+   "texto": "Todos nuestros enemigos abrieron sobre nosotros su boca."
+  },
+  {
+   "versiculo": 47,
+   "texto": "Temor y lazo fue para nosotros, asolamiento y quebrantamiento."
+  },
+  {
+   "versiculo": 48,
+   "texto": "Ríos de aguas echan mis ojos, por el quebrantamiento de la hija de mi pueblo."
+  },
+  {
+   "versiculo": 49,
+   "texto": "Mis ojos destilan, y no cesan, porque no hay alivio,"
+  },
+  {
+   "versiculo": 50,
+   "texto": "Hasta que Jehová mire y vea desde los cielos."
+  },
+  {
+   "versiculo": 51,
+   "texto": "Mis ojos contristaron mi alma, por todas las hijas de mi ciudad."
+  },
+  {
+   "versiculo": 52,
+   "texto": "Mis enemigos me dieron caza como a ave, sin por qué."
+  },
+  {
+   "versiculo": 53,
+   "texto": "Ataron mi vida en calabozo, pusieron piedra sobre mí."
+  },
+  {
+   "versiculo": 54,
+   "texto": "Aguas de avenida vinieron sobre mi cabeza; yo dije; Muerto soy."
+  },
+  {
+   "versiculo": 55,
+   "texto": "Invoqué tu nombre, oh Jehová, desde la cárcel profunda."
+  },
+  {
+   "versiculo": 56,
+   "texto": "Oiste mi voz; no escondas tu oído a mi clamor, para mi respiro."
+  },
+  {
+   "versiculo": 57,
+   "texto": "Acercástete el día que te invoqué; dijiste; No temas."
+  },
+  {
+   "versiculo": 58,
+   "texto": "Abogaste, Señor, la causa de mi alma; redimiste mi vida."
+  },
+  {
+   "versiculo": 59,
+   "texto": "Tú has visto, oh Jehová, mi agravio; defiende mi causa."
+  },
+  {
+   "versiculo": 60,
+   "texto": "Tú has visto toda su venganza; todos sus pensamientos contra mí."
+  },
+  {
+   "versiculo": 61,
+   "texto": "Tú has oído la vergüenza de ellos, oh Jehová, todas sus maquinaciones contra mí;"
+  },
+  {
+   "versiculo": 62,
+   "texto": "Los dichos de los que contra mí se levantaron, y su designio contra mí todo el día."
+  },
+  {
+   "versiculo": 63,
+   "texto": "Su sentarse, y su levantarse mira; yo soy su canción."
+  },
+  {
+   "versiculo": 64,
+   "texto": "Dales el pago, oh Jehová, según la obra de sus manos."
+  },
+  {
+   "versiculo": 65,
+   "texto": "Dales ansia de corazón, tu maldición a ellos."
+  },
+  {
+   "versiculo": 66,
+   "texto": "Persíguelos en tu furor, y quebrántalos de debajo de los cielos, oh Jehová."
+  }
+ ]
+}

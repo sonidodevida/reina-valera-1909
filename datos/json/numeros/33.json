@@ -1,0 +1,232 @@
+{
+ "libro": "Números",
+ "id": "NUM",
+ "capitulo": 33,
+ "escuchar": "https://sonidodevida.com/biblia/numeros/33",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Estas son las estancias de los hijos de Israel, los cuales salieron de la tierra de Egipto por sus escuadrones, bajo la conducta de Moisés y Aarón."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Y Moisés escribió sus salidas conforme a sus jornadas por mandato de Jehová. Estas, pues, son sus estancias con arreglo a sus partidas."
+  },
+  {
+   "versiculo": 3,
+   "texto": "De Rameses partieron en el mes primero, a los quince días del mes primero; el segundo día de la pascua salieron los hijos de Israel con mano alta, a ojos de todos los Egipcios."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Estaban enterrando los Egipcios los que Jehová había muerto de ellos, a todo primogénito; habiendo Jehová hecho también juicios en sus dioses."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Partieron, pues, los hijos de Israel de Rameses, y asentaron campo en Succoth."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Y partiendo de Succoth, asentaron en Etham, que está al cabo del desierto."
+  },
+  {
+   "versiculo": 7,
+   "texto": "Y partiendo de Etham, volvieron sobre Pi-hahiroth, que está delante de Baalsephon, y asentaron delante de Migdol."
+  },
+  {
+   "versiculo": 8,
+   "texto": "Y partiendo de Pi-hahiroth, pasaron por medio de la mar al desierto, y anduvieron camino de tres días por el desierto de Etham, y asentaron en Mara."
+  },
+  {
+   "versiculo": 9,
+   "texto": "Y partiendo de Mara, vinieron a Elim, donde había doce fuentes de aguas, y setenta palmeras; y asentaron allí."
+  },
+  {
+   "versiculo": 10,
+   "texto": "Y partidos de Elim, asentaron junto al mar Bermejo."
+  },
+  {
+   "versiculo": 11,
+   "texto": "Y partidos del mar Bermejo, asentaron en el desierto de Sin."
+  },
+  {
+   "versiculo": 12,
+   "texto": "Y partidos del desierto de Sin, asentaron en Dophca."
+  },
+  {
+   "versiculo": 13,
+   "texto": "Y partidos de Dophca, asentaron en Alús."
+  },
+  {
+   "versiculo": 14,
+   "texto": "Y partidos de Alús, asentaron en Rephidim, donde el pueblo no tuvo aguas para beber."
+  },
+  {
+   "versiculo": 15,
+   "texto": "Y partidos de Rephidim, asentaron en el desierto de Sinaí."
+  },
+  {
+   "versiculo": 16,
+   "texto": "Y partidos del desierto de Sinaí, asentaron en Kibroth-hataava."
+  },
+  {
+   "versiculo": 17,
+   "texto": "Y partidos de Kibroth-hataava, asentaron en Haseroth."
+  },
+  {
+   "versiculo": 18,
+   "texto": "Y partidos de Haseroth, asentaron en Ritma."
+  },
+  {
+   "versiculo": 19,
+   "texto": "Y partidos de Ritma, asentaron en Rimmón-peres."
+  },
+  {
+   "versiculo": 20,
+   "texto": "Y partidos de Rimmón-peres, asentaron en Libna."
+  },
+  {
+   "versiculo": 21,
+   "texto": "Y partidos de Libna, asentaron en Rissa."
+  },
+  {
+   "versiculo": 22,
+   "texto": "Y partidos de Rissa, asentaron en Ceelatha."
+  },
+  {
+   "versiculo": 23,
+   "texto": "Y partidos de Ceelatha, asentaron en el monte de Séfer."
+  },
+  {
+   "versiculo": 24,
+   "texto": "Y partidos del monte de Séfer, asentaron en Harada."
+  },
+  {
+   "versiculo": 25,
+   "texto": "Y partidos de Harada, asentaron en Maceloth."
+  },
+  {
+   "versiculo": 26,
+   "texto": "Y partidos de Maceloth, asentaron en Tahath."
+  },
+  {
+   "versiculo": 27,
+   "texto": "Y partidos de Tahath, asentaron en Tara."
+  },
+  {
+   "versiculo": 28,
+   "texto": "Y partidos de Tara, asentaron en Mithca."
+  },
+  {
+   "versiculo": 29,
+   "texto": "Y partidos de Mithca, asentaron en Hasmona."
+  },
+  {
+   "versiculo": 30,
+   "texto": "Y partidos de Hasmona, asentaron en Moseroth."
+  },
+  {
+   "versiculo": 31,
+   "texto": "Y partidos de Moseroth, asentaron en Bene-jaacán."
+  },
+  {
+   "versiculo": 32,
+   "texto": "Y partidos de Bene-jaacán, asentaron en el monte de Gidgad."
+  },
+  {
+   "versiculo": 33,
+   "texto": "Y partidos del monte de Gidgad, asentaron en Jotbatha."
+  },
+  {
+   "versiculo": 34,
+   "texto": "Y partidos de Jotbatha, asentaron en Abrona."
+  },
+  {
+   "versiculo": 35,
+   "texto": "Y partidos de Abrona, asentaron en Esion-geber."
+  },
+  {
+   "versiculo": 36,
+   "texto": "Y partidos de Esion-geber, asentaron en el desierto de Zin, que es Cades."
+  },
+  {
+   "versiculo": 37,
+   "texto": "Y partidos de Cades, asentaron en el monte de Hor, en la extremidad del país de Edom."
+  },
+  {
+   "versiculo": 38,
+   "texto": "Y subió Aarón el sacerdote al monte de Hor, conforme al dicho de Jehová, y allí murió a los cuarenta años de la salida de los hijos de Israel de la tierra de Egipto, en el mes quinto, en el primero del mes."
+  },
+  {
+   "versiculo": 39,
+   "texto": "Y era Aarón de edad de ciento y veinte y tres años, cuando murió en el monte de Hor."
+  },
+  {
+   "versiculo": 40,
+   "texto": "Y el Cananeo, rey de Arad, que habitaba al mediodía en la tierra de Canaán, oyó como habían venido los hijos de Israel."
+  },
+  {
+   "versiculo": 41,
+   "texto": "Y partidos del monte de Hor, asentaron en Salmona."
+  },
+  {
+   "versiculo": 42,
+   "texto": "Y partidos de Salmona, asentaron en Phunón."
+  },
+  {
+   "versiculo": 43,
+   "texto": "Y partidos de Phunón, asentaron en Oboth."
+  },
+  {
+   "versiculo": 44,
+   "texto": "Y partidos de Oboth, asentaron en Ije-abarim; en el término de Moab."
+  },
+  {
+   "versiculo": 45,
+   "texto": "Y partidos de Ije-abarim, asentaron en Dibon-gad."
+  },
+  {
+   "versiculo": 46,
+   "texto": "Y partidos de Dibon-gad, asentaron en Almon-diblathaim."
+  },
+  {
+   "versiculo": 47,
+   "texto": "Y partidos de Almon-diblathaim, asentaron en los montes de Abarim, delante de Nebo."
+  },
+  {
+   "versiculo": 48,
+   "texto": "Y partidos de los montes de Abarim, asentaron en los campos de Moab, junto al Jordán de Jericó."
+  },
+  {
+   "versiculo": 49,
+   "texto": "Finalmente asentaron junto al Jordán, desde Beth-jesimoth hasta Abel-sitim, en los campos de Moab."
+  },
+  {
+   "versiculo": 50,
+   "texto": "Y habló Jehová a Moisés en los campos de Moab junto al Jordán de Jericó, diciendo:"
+  },
+  {
+   "versiculo": 51,
+   "texto": "Habla a los hijos de Israel, y diles; Cuando hubiereis pasado el Jordán a la tierra de Canaán,"
+  },
+  {
+   "versiculo": 52,
+   "texto": "Echaréis a todos los moradores del país de delante de vosotros, y destruiréis todas sus pinturas, y todas sus imágenes de fundición, y arruinaréis todos sus altos;"
+  },
+  {
+   "versiculo": 53,
+   "texto": "Y echaréis los moradores de la tierra, y habitaréis en ella; porque yo os la he dado para que la poseáis."
+  },
+  {
+   "versiculo": 54,
+   "texto": "Y heredaréis la tierra por suertes por vuestras familias; a los muchos daréis mucho por su heredad, y a los pocos daréis menos por heredad suya; donde le saliere la suerte, allí la tendrá cada uno; por las tribus de vuestros padres heredaréis."
+  },
+  {
+   "versiculo": 55,
+   "texto": "Y si no echareis los moradores del país de delante de vosotros, sucederá que los que dejareis de ellos serán por aguijones en vuestros ojos, y por espinas en vuestros costados, y afligiros han sobre la tierra en que vosotros habitareis."
+  },
+  {
+   "versiculo": 56,
+   "texto": "Será además, que haré a vosotros como yo pensé hacerles a ellos."
+  }
+ ]
+}

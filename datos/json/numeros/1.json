@@ -1,0 +1,224 @@
+{
+ "libro": "Números",
+ "id": "NUM",
+ "capitulo": 1,
+ "escuchar": "https://sonidodevida.com/biblia/numeros/1",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Y habló Jehová a Moisés en el desierto de Sinaí, en el tabernáculo del testimonio, en el primero del mes segundo, en el segundo año de su salida de la tierra de Egipto, diciendo;"
+  },
+  {
+   "versiculo": 2,
+   "texto": "Tomad el encabezamiento de toda la congregación de los hijos de Israel por sus familias, por las casas de sus padres, con la cuenta de los nombres, todos los hombres por sus cabezas;"
+  },
+  {
+   "versiculo": 3,
+   "texto": "De veinte años arriba, todos los que pueden salir a la guerra en Israel, los contaréis tú y Aarón por sus cuadrillas."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Y estará con vosotros un hombre de cada tribu, cada uno cabeza de la casa de sus padres."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Y estos son los nombres de los hombres que estarán con vosotros; De la tribu de Rubén, Elisur hijo de Sedeur."
+  },
+  {
+   "versiculo": 6,
+   "texto": "De Simeón, Selumiel hijo de Zurisaddai."
+  },
+  {
+   "versiculo": 7,
+   "texto": "De Judá, Naasón hijo de Aminadab."
+  },
+  {
+   "versiculo": 8,
+   "texto": "De Isacar, Nathanael hijo de Suar."
+  },
+  {
+   "versiculo": 9,
+   "texto": "De Zabulón, Eliab hijo de Helón."
+  },
+  {
+   "versiculo": 10,
+   "texto": "De los hijos de José; de Efraín, Elisama hijo de Ammiud; de Manasés, Gamaliel hijo de Pedasur."
+  },
+  {
+   "versiculo": 11,
+   "texto": "De Benjamín, Abidán hijo de Gedeón."
+  },
+  {
+   "versiculo": 12,
+   "texto": "De Dan, Ahiezer hijo de Ammisaddai."
+  },
+  {
+   "versiculo": 13,
+   "texto": "De Aser, Phegiel hijo de Ocrán."
+  },
+  {
+   "versiculo": 14,
+   "texto": "De Gad, Eliasaph hijo de Dehuel."
+  },
+  {
+   "versiculo": 15,
+   "texto": "De Neftalí, Ahira hijo de Enán."
+  },
+  {
+   "versiculo": 16,
+   "texto": "Estos eran los nombrados de la congregación, príncipes de las tribus de sus padres, capitanes de los millares de Israel."
+  },
+  {
+   "versiculo": 17,
+   "texto": "Tomó pues Moisés y Aarón a estos hombres que fueron declarados por sus nombres;"
+  },
+  {
+   "versiculo": 18,
+   "texto": "Y juntaron toda la congregación en el primero del mes segundo, y fueron reunidos sus linajes, por las casas de sus padres, según la cuenta de los nombres, de veinte años arriba, por sus cabezas,"
+  },
+  {
+   "versiculo": 19,
+   "texto": "Como Jehová lo había mandado a Moisés; y los contó en el desierto de Sinaí."
+  },
+  {
+   "versiculo": 20,
+   "texto": "Y los hijos de Rubén, primogénito de Israel, por sus generaciones, por sus familias, por las casas de sus padres, conforme a la cuenta de los nombres por sus cabezas, todos los hombres de veinte años arriba, todos los que podían salir a la guerra;"
+  },
+  {
+   "versiculo": 21,
+   "texto": "Los contados de ellos, de la tribu de Rubén, fueron cuarenta y seis mil y quinientos."
+  },
+  {
+   "versiculo": 22,
+   "texto": "De los hijos de Simeón, por sus generaciones, por sus familias, por las casas de sus padres, los contados de ellos conforme a la cuenta de los nombres por sus cabezas, todos los hombres de veinte años arriba, todos los que podían salir a la guerra;"
+  },
+  {
+   "versiculo": 23,
+   "texto": "Los contados de ellos, de la tribu de Simeón, cincuenta y nueve mil y trescientos."
+  },
+  {
+   "versiculo": 24,
+   "texto": "De los hijos de Gad, por sus generaciones, por sus familias, por las casas de sus padres, conforme a la cuenta de los nombres, de veinte años arriba, todos los que podían salir a la guerra;"
+  },
+  {
+   "versiculo": 25,
+   "texto": "Los contados de ellos, de la tribu de Gad, cuarenta y cinco mil seiscientos y cincuenta."
+  },
+  {
+   "versiculo": 26,
+   "texto": "De los hijos de Judá, por sus generaciones, por sus familias, por las casas de sus padres, conforme a la cuenta de los nombres, de veinte años arriba, todos los que podían salir a la guerra;"
+  },
+  {
+   "versiculo": 27,
+   "texto": "Los contados de ellos, de la tribu de Judá, setenta y cuatro mil y seiscientos."
+  },
+  {
+   "versiculo": 28,
+   "texto": "De los hijos de Isacar, por sus generaciones, por sus familias, por las casas de sus padres, conforme a la cuenta de los nombres, de veinte años arriba, todos los que podían salir a la guerra;"
+  },
+  {
+   "versiculo": 29,
+   "texto": "Los contados de ellos, de la tribu de Isacar, cincuenta y cuatro mil y cuatrocientos."
+  },
+  {
+   "versiculo": 30,
+   "texto": "De los hijos de Zabulón, por sus generaciones, por sus familias, por las casas de sus padres, conforme a la cuenta de sus nombres, de veinte años arriba, todos los que podían salir a la guerra;"
+  },
+  {
+   "versiculo": 31,
+   "texto": "Los contados de ellos, de la tribu de Zabulón, cincuenta y siete mil y cuatrocientos."
+  },
+  {
+   "versiculo": 32,
+   "texto": "De los hijos de José; de los hijos de Efraín, por sus generaciones, por sus familias, por las casas de sus padres, conforme a la cuenta de los nombres, de veinte años arriba, todos los que podían salir a la guerra;"
+  },
+  {
+   "versiculo": 33,
+   "texto": "Los contados de ellos, de la tribu de Efraín, cuarenta mil y quinientos."
+  },
+  {
+   "versiculo": 34,
+   "texto": "De los hijos de Manasés, por sus generaciones, por sus familias, por las casas de sus padres, conforme a la cuenta de los nombres, de veinte años arriba, todos los que podían salir a la guerra;"
+  },
+  {
+   "versiculo": 35,
+   "texto": "Los contados de ellos, de la tribu de Manasés, treinta y dos mil y doscientos."
+  },
+  {
+   "versiculo": 36,
+   "texto": "De los hijos de Benjamín, por sus generaciones, por sus familias, por las casas de sus padres, conforme a la cuenta de los nombres, de veinte años arriba, todos los que podían salir a la guerra;"
+  },
+  {
+   "versiculo": 37,
+   "texto": "Los contados de ellos, de la tribu de Benjamín, treinta y cinco mil y cuatrocientos."
+  },
+  {
+   "versiculo": 38,
+   "texto": "De los hijos de Dan, por sus generaciones, por sus familias, por las casas de sus padres, conforme a la cuenta de los nombres, de veinte años arriba, todos los que podían salir a la guerra;"
+  },
+  {
+   "versiculo": 39,
+   "texto": "Los contados de ellos, de la tribu de Dan, sesenta y dos mil y setecientos."
+  },
+  {
+   "versiculo": 40,
+   "texto": "De los hijos de Aser, por sus generaciones, por sus familias, por las casas de sus padres, conforme a la cuenta de los nombres, de veinte años arriba, todos los que podían salir a la guerra;"
+  },
+  {
+   "versiculo": 41,
+   "texto": "Los contados de ellos, de la tribu de Aser, cuarenta y un mil y quinientos."
+  },
+  {
+   "versiculo": 42,
+   "texto": "De los hijos de Neftalí, por sus generaciones, por sus familias, por las casas de sus padres, conforme a la cuenta de los nombres, de veinte años arriba, todos los que podían salir a la guerra;"
+  },
+  {
+   "versiculo": 43,
+   "texto": "Los contados de ellos, de la tribu de Neftalí, cincuenta y tres mil y cuatrocientos."
+  },
+  {
+   "versiculo": 44,
+   "texto": "Estos fueron los contados, los cuales contaron Moisés y Aarón, con los príncipes de Israel, que eran doce, uno por cada casa de sus padres."
+  },
+  {
+   "versiculo": 45,
+   "texto": "Y fueron todos los contados de los hijos de Israel por las casas de sus padres, de veinte años arriba, todos los que podían salir a la guerra en Israel;"
+  },
+  {
+   "versiculo": 46,
+   "texto": "Fueron todos los contados seiscientos tres mil quinientos y cincuenta."
+  },
+  {
+   "versiculo": 47,
+   "texto": "Pero los Levitas no fueron contados entre ellos según la tribu de sus padres."
+  },
+  {
+   "versiculo": 48,
+   "texto": "Porque habló Jehová a Moisés, diciendo:"
+  },
+  {
+   "versiculo": 49,
+   "texto": "Solamente no contarás la tribu de Leví, ni tomarás la cuenta de ellos entre los hijos de Israel;"
+  },
+  {
+   "versiculo": 50,
+   "texto": "Pero tú pondrás a los Levitas en el tabernáculo del testimonio, y sobre todos sus vasos, y sobre todas las cosas que le pertenecen; ellos llevarán el tabernáculo y todos sus vasos, y ellos servirán en él, y asentarán sus tiendas alrededor del tabernáculo."
+  },
+  {
+   "versiculo": 51,
+   "texto": "Y cuando el tabernáculo partiere, los Levitas lo desarmarán; y cuando el tabernáculo parare, los Levitas lo armarán; y el extraño que se llegare, morirá."
+  },
+  {
+   "versiculo": 52,
+   "texto": "Y los hijos de Israel asentarán sus tiendas cada uno en su escuadrón, y cada uno junto a su bandera, por sus cuadrillas;"
+  },
+  {
+   "versiculo": 53,
+   "texto": "Pero los Levitas asentarán las suyas alrededor del tabernáculo del testimonio, y no habrá ira sobre la congregación de los hijos de Israel; y los Levitas tendrán la guarda del tabernáculo del testimonio."
+  },
+  {
+   "versiculo": 54,
+   "texto": "E hicieron los hijos de Israel conforme a todas las cosas que mandó Jehová a Moisés: así lo hicieron."
+  }
+ ]
+}

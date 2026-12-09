@@ -1,0 +1,20 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 133,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/133",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Cántico gradual; de David. ¡Mirad cuán bueno y cuán delicioso es habitar los hermanos igualmente en uno!"
+  },
+  {
+   "versiculo": 2,
+   "texto": "Es como el buen óleo sobre la cabeza, el cual desciende sobre la barba, la barba de Aarón, y que baja hasta el borde de sus vestiduras;"
+  },
+  {
+   "versiculo": 3,
+   "texto": "Como el rocío de Hermón, que desciende sobre los montes de Sión; porque allí envía Jehová bendición, y vida eterna."
+  }
+ ]
+}

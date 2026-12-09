@@ -1,0 +1,28 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 15,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/15",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Salmo de David. Jehová, ¿quién habitará en tu tabernáculo? ¿quién residirá en el monte de tu santidad?"
+  },
+  {
+   "versiculo": 2,
+   "texto": "El que anda en integridad, y obra justicia, y habla verdad en su corazón."
+  },
+  {
+   "versiculo": 3,
+   "texto": "El que no detrae con su lengua, ni hace mal a su prójimo, ni contra su prójimo acoge vergüenza alguna."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Aquel a cuyos ojos es menospreciado el vil; pero honra a los que temen a Jehová; y habiendo jurado en daño suyo, no por eso muda."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Quien su dinero no dio a usura, ni contra el inocente tomó cohecho. El que hace estas cosas, no resbalará para siempre."
+  }
+ ]
+}

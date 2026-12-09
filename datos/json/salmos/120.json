@@ -1,0 +1,36 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 120,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/120",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Cántico gradual. A Jehová llamé estando en angustia, y él me respondió."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Libra mi alma, oh Jehová, de labio mentiroso, de la lengua fraudulenta."
+  },
+  {
+   "versiculo": 3,
+   "texto": "¿Qué te dará, o qué te aprovechará, oh lengua engañosa?"
+  },
+  {
+   "versiculo": 4,
+   "texto": "Agudas flechas de valiente, con brasas de enebro."
+  },
+  {
+   "versiculo": 5,
+   "texto": "¡Ay de mí, que peregrino en Mesech, y habito entre las tiendas de Kedar!"
+  },
+  {
+   "versiculo": 6,
+   "texto": "Mucho se detiene mi alma con los que aborrecen la paz."
+  },
+  {
+   "versiculo": 7,
+   "texto": "Yo soy pacífico; pero ellos, así que hablo, me hacen guerra."
+  }
+ ]
+}

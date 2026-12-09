@@ -1,0 +1,32 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 126,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/126",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Cántico gradual. Cuando Jehová hiciere tornar la cautividad de Sión, seremos como los que sueñan."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Entonces nuestra boca se llenará de risa, y nuestra lengua de alabanza; entonces dirán entre las gentes; Grandes cosas ha hecho Jehová con éstos."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Grandes cosas ha hecho Jehová con nosotros; estaremos alegres."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Haz volver nuestra cautividad, oh Jehová, como los arroyos en el austro."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Los que sembraron con lágrimas, con regocijo segarán."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Irá andando y llorando el que lleva la preciosa semilla; pero volverá a venir con regocijo, trayendo sus manojos."
+  }
+ ]
+}

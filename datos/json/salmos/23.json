@@ -1,0 +1,32 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 23,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/23",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Salmo de David. Jehová es mi pastor; nada me faltará."
+  },
+  {
+   "versiculo": 2,
+   "texto": "En lugares de delicados pastos me hará yacer; junto a aguas de reposo me pastoreará."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Confortará mi alma; guiaráme por sendas de justicia por amor de su nombre."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Aunque ande en valle de sombra de muerte, no temeré mal alguno; porque tú estarás conmigo; tu vara y tu cayado me infundirán aliento."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Aderezarás mesa delante de mí, en presencia de mis angustiadores; ungiste mi cabeza con aceite; mi copa está rebosando."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Ciertamente el bien y la misericordia me seguirán todos los días de mi vida; y en la casa de Jehová moraré por largos días."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "libro": "Ezequiel",
+ "id": "EZK",
+ "capitulo": 2,
+ "escuchar": "https://sonidodevida.com/biblia/ezequiel/2",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Y me dijo; Hijo del hombre, está sobre tus pies, y hablaré contigo."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Y entró Espíritu en mí luego que me habló, y me afirmó sobre mis pies, y oía al que me hablaba."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Y me dijo: Hijo del hombre, yo te envío a los hijos de Israel, a gentes rebeldes que se rebelaron contra mí; ellos y sus padres se han rebelado contra mí hasta este mismo día."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Yo pues te envío a hijos de duro rostro y de empedernido corazón; y les dirás; Así ha dicho el Señor Jehová."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Acaso ellos escuchen; y si no escucharen, (porque son una rebelde familia,) siempre conocerán que hubo profeta entre ellos."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Y tú, hijo del hombre, no temas de ellos, ni tengas miedo de sus palabras, aunque te hallas entre zarzas y espinas, y tú moras con escorpiones; no tengas miedo de sus palabras, ni temas delante de ellos, porque son casa rebelde."
+  },
+  {
+   "versiculo": 7,
+   "texto": "Les hablarás pues mis palabras, escuchen o dejen de escuchar; porque son muy rebeldes."
+  },
+  {
+   "versiculo": 8,
+   "texto": "Pero tú, hijo del hombre, oye lo que yo te hablo; no seas tú rebelde como la casa rebelde; abre tu boca, y come lo que yo te doy."
+  },
+  {
+   "versiculo": 9,
+   "texto": "Y miré, y he aquí una mano me fue enviada, y en ella había un rollo de libro."
+  },
+  {
+   "versiculo": 10,
+   "texto": "Y extendiolo delante de mí, y estaba escrito delante y detrás; y había escritos en él lamentos, y lamentación, y ayes."
+  }
+ ]
+}

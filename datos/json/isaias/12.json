@@ -1,0 +1,32 @@
+{
+ "libro": "Isaías",
+ "id": "ISA",
+ "capitulo": 12,
+ "escuchar": "https://sonidodevida.com/biblia/isaias/12",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Y dirás en aquel día; Cantaré a ti, oh Jehová; pues aunque te enojaste contra mí, tu furor se apartó, y me has consolado."
+  },
+  {
+   "versiculo": 2,
+   "texto": "He aquí Dios es salvación mía; aseguraréme, y no temeré; porque mi fortaleza y mi canción es JAH Jehová, el cual ha sido salvación para mí."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Sacaréis aguas con gozo de las fuentes de la salvación."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Y diréis en aquel día; Cantad a Jehová, aclamad su nombre, haced célebres en los pueblos sus obras, recordad que su nombre es engrandecido."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Cantad salmos a Jehová; porque ha hecho cosas magníficas; sea sabido esto por toda la tierra."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Regocíjate y canta, oh moradora de Sión; porque grande es en medio de ti el Santo de Israel."
+  }
+ ]
+}

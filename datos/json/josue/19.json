@@ -1,0 +1,212 @@
+{
+ "libro": "Josué",
+ "id": "JOS",
+ "capitulo": 19,
+ "escuchar": "https://sonidodevida.com/biblia/josue/19",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "La segunda suerte salió por Simeón, por la tribu de los hijos de Simeón conforme a sus familias; y su heredad fue entre la heredad de los hijos de Judá."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Y tuvieron en su heredad a Beer-seba, Seba, y Molada,"
+  },
+  {
+   "versiculo": 3,
+   "texto": "Hasar-sual, Bala, y Esem,"
+  },
+  {
+   "versiculo": 4,
+   "texto": "Heltolad, Betul, y Horma,"
+  },
+  {
+   "versiculo": 5,
+   "texto": "Siclag, Beth-marcaboth, y Hasar-susa,"
+  },
+  {
+   "versiculo": 6,
+   "texto": "Beth-lebaoth, y Saruhén; trece ciudades con sus aldeas;"
+  },
+  {
+   "versiculo": 7,
+   "texto": "Aín, Rimmón, Eter, y Asán; cuatro ciudades con sus aldeas;"
+  },
+  {
+   "versiculo": 8,
+   "texto": "Y todas las aldeas que estaban alrededor de estas ciudades hasta Baalath-beer, que es Ramat del mediodía. Esta es la heredad de la tribu de los hijos de Simeón, según sus familias."
+  },
+  {
+   "versiculo": 9,
+   "texto": "De la suerte de los hijos de Judá fue sacada la heredad de los hijos de Simeón; por cuanto la parte de los hijos de Judá era excesiva para ellos; así que los hijos de Simeón tuvieron su heredad en medio de la de ellos."
+  },
+  {
+   "versiculo": 10,
+   "texto": "La tercera suerte salió por los hijos de Zabulón conforme a sus familias; y el término de su heredad fue hasta Sarid."
+  },
+  {
+   "versiculo": 11,
+   "texto": "Y su término sube hasta la mar y hasta Merala, y llega hasta Dabbe-seth, y de allí llega al arroyo que está delante de Jocneam;"
+  },
+  {
+   "versiculo": 12,
+   "texto": "Y tornando de Sarid hacia oriente, donde nace el sol al término de Chisiloth-tabor, sale a Dabrath, y sube a Jafia;"
+  },
+  {
+   "versiculo": 13,
+   "texto": "Y pasando de allí hacia el lado oriental a Gith-hepher y a Itta-kazin, sale a Rimmón rodeando a Nea;"
+  },
+  {
+   "versiculo": 14,
+   "texto": "Y de aquí torna este término al norte a Hanatón, viniendo a salir al valle de Iftael;"
+  },
+  {
+   "versiculo": 15,
+   "texto": "Y abraza Catah, y Naalal, y Simrón, e Ideala, y Beth-lehem; doce ciudades con sus aldeas."
+  },
+  {
+   "versiculo": 16,
+   "texto": "Esta es la heredad de los hijos de Zabulón por sus familias; estas ciudades con sus aldeas."
+  },
+  {
+   "versiculo": 17,
+   "texto": "La cuarta suerte salió por Isacar, por los hijos de Isacar conforme a sus familias."
+  },
+  {
+   "versiculo": 18,
+   "texto": "Y fue su término Izreel, y Chesullot, y Sunem,"
+  },
+  {
+   "versiculo": 19,
+   "texto": "Y Hapharaim, y Sión, y Anaarath,"
+  },
+  {
+   "versiculo": 20,
+   "texto": "Y Rabbit, y Chisión, y Ebes,"
+  },
+  {
+   "versiculo": 21,
+   "texto": "Y Rameth, y En-gannim, y En-hadda y Beth-passes;"
+  },
+  {
+   "versiculo": 22,
+   "texto": "Y llega este término hasta Tabor, y Sahasim, y Beth-semes; y sale su término al Jordán; diez y seis ciudades con sus aldeas."
+  },
+  {
+   "versiculo": 23,
+   "texto": "Esta es la heredad de la tribu de los hijos de Isacar conforme a sus familias; estas ciudades con sus aldeas."
+  },
+  {
+   "versiculo": 24,
+   "texto": "Y salió la quinta suerte por la tribu de los hijos de Aser por sus familias."
+  },
+  {
+   "versiculo": 25,
+   "texto": "Y su término fue Helcat, y Halí, y Betén, y Axaph,"
+  },
+  {
+   "versiculo": 26,
+   "texto": "Y Alammelec, y Amead, y Miseal; y llega hasta Carmel al occidente, y a Sihor-libnath;"
+  },
+  {
+   "versiculo": 27,
+   "texto": "Y tornando de donde nace el sol a Beth-dagón, llega a Zabulón, y al valle de Iftael al norte, a Beth-emec, y a Nehiel, y sale a Cabul a la izquierda;"
+  },
+  {
+   "versiculo": 28,
+   "texto": "Y abraza a Hebrón, y Rehob, y Hammón, y Cana, hasta la gran Sidón;"
+  },
+  {
+   "versiculo": 29,
+   "texto": "Y torna de allí este término a Horma, y hasta la fuerte ciudad de Tiro, y torna este término a Hosa, y sale a la mar desde el territorio de Achzib;"
+  },
+  {
+   "versiculo": 30,
+   "texto": "Abraza también Umma, y Aphec, y Rehob; veinte y dos ciudades con sus aldeas."
+  },
+  {
+   "versiculo": 31,
+   "texto": "Esta es la heredad de la tribu de los hijos de Aser por sus familias; estas ciudades con sus aldeas."
+  },
+  {
+   "versiculo": 32,
+   "texto": "La sexta suerte salió por los hijos de Neftalí, por los hijos de Neftalí conforme a sus familias."
+  },
+  {
+   "versiculo": 33,
+   "texto": "Y fue su término desde Heleph, y Allón-saananim, y Adami-neceb, y Jabneel, hasta Lacum; y sale al Jordán;"
+  },
+  {
+   "versiculo": 34,
+   "texto": "Y tornando de allí este término hacia el occidente a Aznot-tabor, pasa de allí a Hucuca, y llega hasta Zabulón al mediodía, y al occidente confina con Aser, y con Judá al Jordán hacia donde nace el sol."
+  },
+  {
+   "versiculo": 35,
+   "texto": "Y las ciudades fuertes son Siddim, Ser, y Hamath, Raccath, y Cinneroth,"
+  },
+  {
+   "versiculo": 36,
+   "texto": "Y Adama, y Rama, y Asor,"
+  },
+  {
+   "versiculo": 37,
+   "texto": "Y Cedes, y Edrei, y En-hasor,"
+  },
+  {
+   "versiculo": 38,
+   "texto": "E Irón, y Migdalel, y Horem, y Beth-anath, y Beth-semes; diez y nueve ciudades con sus aldeas."
+  },
+  {
+   "versiculo": 39,
+   "texto": "Esta es la heredad de la tribu de los hijos de Neftalí por sus familias; estas ciudades con sus aldeas."
+  },
+  {
+   "versiculo": 40,
+   "texto": "La séptima suerte salió por la tribu de los hijos de Dan por sus familias."
+  },
+  {
+   "versiculo": 41,
+   "texto": "Y fue el término de su heredad, Sora, y Estaol, e Ir-semes,"
+  },
+  {
+   "versiculo": 42,
+   "texto": "Y Saalabín, y Ailón, y Jeth-la,"
+  },
+  {
+   "versiculo": 43,
+   "texto": "Y Elón, y Timnatha, y Ecrón,"
+  },
+  {
+   "versiculo": 44,
+   "texto": "Y Eltechê, Gibbethón, y Baalath,"
+  },
+  {
+   "versiculo": 45,
+   "texto": "Y Jehud, y Bene-berác, y Gath-rimmón,"
+  },
+  {
+   "versiculo": 46,
+   "texto": "Y Mejarcón, y Raccón, con el término que está delante de Joppa."
+  },
+  {
+   "versiculo": 47,
+   "texto": "Y faltóles término a los hijos de Dan; y subieron los hijos de Dan y combatieron a Lesem, y tomándola metiéronla a filo de espada, y la poseyeron, y habitaron en ella; y llamaron a Lesem, Dan, del nombre de Dan su padre."
+  },
+  {
+   "versiculo": 48,
+   "texto": "Esta es la heredad de la tribu de los hijos de Dan conforme a sus familias; estas ciudades con sus aldeas."
+  },
+  {
+   "versiculo": 49,
+   "texto": "Y después que acabaron de repartir la tierra en heredad por sus términos, dieron los hijos de Israel heredad a Josué hijo de Nun en medio de ellos;"
+  },
+  {
+   "versiculo": 50,
+   "texto": "Según la palabra de Jehová, le dieron la ciudad que él pidió, Timnath-sera, en el monte de Efraín; y él reedificó la ciudad, y habitó en ella."
+  },
+  {
+   "versiculo": 51,
+   "texto": "Estas son las heredades que Eleazar sacerdote, y Josué hijo de Nun, y los principales de los padres, entregaron por suerte en posesión a las tribus de los hijos de Israel en Silo delante de Jehová, a la entrada del tabernáculo del testimonio; y acabaron de repartir la tierra."
+  }
+ ]
+}

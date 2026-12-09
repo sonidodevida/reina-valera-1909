@@ -1,0 +1,40 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 3,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/3",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Salmo de David, cuando huía de delante de Absalom su hijo. ¡Oh Jehová, cuánto se han multiplicado mis enemigos! muchos se levantan contra mí."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Muchos dicen de mi vida: No hay para él salvación en Dios. (Selah.)"
+  },
+  {
+   "versiculo": 3,
+   "texto": "Pero tú, Jehová, eres escudo alrededor de mí; mi gloria, y el que ensalza mi cabeza."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Con mi voz clamé a Jehová, y él me respondió desde el monte de su santidad. (Selah.)"
+  },
+  {
+   "versiculo": 5,
+   "texto": "Yo me acosté, y dormí, y desperté; porque Jehová me sostuvo."
+  },
+  {
+   "versiculo": 6,
+   "texto": "No temeré de diez millares de pueblos, que pusieren cerco contra mí."
+  },
+  {
+   "versiculo": 7,
+   "texto": "Levántate, Jehová; sálvame, Dios mío; porque tú heriste a todos mis enemigos en la quijada; los dientes de los malos quebrantaste."
+  },
+  {
+   "versiculo": 8,
+   "texto": "De Jehová es la salvación; sobre tu pueblo será tu bendición. (Selah.)"
+  }
+ ]
+}

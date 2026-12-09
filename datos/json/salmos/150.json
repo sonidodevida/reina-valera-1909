@@ -1,0 +1,32 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 150,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/150",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Aleluya. Alabad a Dios en su santuario; alabadle en la extensión de su fortaleza."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Alabadle por sus proezas; alabadle conforme a la muchedumbre de su grandeza."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Alabadle a son de bocina; alabadle con salterio y arpa."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Alabadle con adufe y flauta; alabadle con cuerdas y órgano."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Alabadle con címbalos resonantes; alabadle con címbalos de júbilo."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Todo lo que respira alabe a JAH. Aleluya."
+  }
+ ]
+}

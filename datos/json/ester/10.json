@@ -1,0 +1,20 @@
+{
+ "libro": "Ester",
+ "id": "EST",
+ "capitulo": 10,
+ "escuchar": "https://sonidodevida.com/biblia/ester/10",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Y el rey Assuero impuso tributo sobre la tierra y las islas de la mar."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Y toda la obra de su fortaleza, y de su valor, y la declaración de la grandeza de Mardochêo, con que el rey le engrandeció, ¿no está escrito en el libro de los anales de los reyes de Media y de Persia?"
+  },
+  {
+   "versiculo": 3,
+   "texto": "Porque Mardochêo Judío fue segundo después del rey Assuero, y grande entre los Judíos, y acepto a la multitud de sus hermanos, procurando el bien de su pueblo, y hablando paz para toda su semilla."
+  }
+ ]
+}

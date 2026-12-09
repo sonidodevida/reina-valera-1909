@@ -1,0 +1,36 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 87,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/87",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "A los hijos de Coré; Salmo; Canción. Su cimiento es en montes de santidad."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Ama Jehová las puertas de Sión más que todas las moradas de Jacob."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Cosas ilustres son dichas de ti, ciudad de Dios. (Selah.)"
+  },
+  {
+   "versiculo": 4,
+   "texto": "Yo me acordaré de Rahab y de Babilonia entre los que me conocen; he aquí Palestina, y Tiro, con Etiopía; éste nació allá."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Y de Sión se dirá; Este y aquél han nacido en ella; y fortificarála el mismo Altísimo."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Jehová contará cuando se escribieren los pueblos; Este nació allí. (Selah.)"
+  },
+  {
+   "versiculo": 7,
+   "texto": "Y cantores y tañedores en ella dirán; Todas mis fuentes estarán en ti."
+  }
+ ]
+}

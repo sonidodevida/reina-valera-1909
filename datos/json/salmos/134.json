@@ -1,0 +1,20 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 134,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/134",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Cántico gradual. Mirad, bendecid a Jehová, vosotros todos los siervos de Jehová, los que en la casa de Jehová estáis por las noches."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Alzad vuestras manos al santuario, y bendecid a Jehová."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Bendígate Jehová desde Sión, el cual ha hecho los cielos y la tierra."
+  }
+ ]
+}

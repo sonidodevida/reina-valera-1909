@@ -1,0 +1,44 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 20,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/20",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Al Músico principal; Salmo de David. Oigate Jehová en el día de conflicto; defiéndate el nombre del Dios de Jacob."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Envíete ayuda desde el santuario, y desde Sión te sostenga."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Haga memoria de todos tus presentes, y reduzca a ceniza tu holocausto. (Selah.)"
+  },
+  {
+   "versiculo": 4,
+   "texto": "Déte conforme a tu corazón, y cumpla todo tu consejo."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Nosotros nos alegraremos por tu salvación, y alzaremos pendón en el nombre de nuestro Dios; cumpla Jehová todas tus peticiones."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Ahora echo de ver que Jehová guarda a su ungido; oirálo desde los cielos de su santidad, con la fuerza de la salvación de su diestra."
+  },
+  {
+   "versiculo": 7,
+   "texto": "Estos confían en carros, y aquéllos en caballos; pero nosotros del nombre de Jehová nuestro Dios tendremos memoria."
+  },
+  {
+   "versiculo": 8,
+   "texto": "Ellos arrodillaron, y cayeron; pero nosotros nos levantamos, y nos enhestamos."
+  },
+  {
+   "versiculo": 9,
+   "texto": "Salva, Jehová; que el Rey nos oiga el día que lo invocáremos."
+  }
+ ]
+}

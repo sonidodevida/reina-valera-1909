@@ -1,0 +1,196 @@
+{
+ "libro": "Levítico",
+ "id": "LEV",
+ "capitulo": 11,
+ "escuchar": "https://sonidodevida.com/biblia/levitico/11",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Y habló Jehová a Moisés y a Aarón, diciéndoles;"
+  },
+  {
+   "versiculo": 2,
+   "texto": "Hablad a los hijos de Israel, diciendo; Estos son los animales que comeréis de todos los animales que están sobre la tierra."
+  },
+  {
+   "versiculo": 3,
+   "texto": "De entre los animales, todo el de pezuña, y que tiene las pezuñas hendidas, y que rumia, éste comeréis."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Estos sin embargo no comeréis de los que rumian, y de los que tienen pezuña; el camello, porque rumia pero no tiene pezuña hendida, habéis de tenerlo por impuro;"
+  },
+  {
+   "versiculo": 5,
+   "texto": "También el conejo, porque rumia, pero no tiene pezuña, tendréislo por impuro;"
+  },
+  {
+   "versiculo": 6,
+   "texto": "Asimismo la liebre, porque rumia, pero no tiene pezuña, tendréisla por impura;"
+  },
+  {
+   "versiculo": 7,
+   "texto": "También el puerco, porque tiene pezuñas, y es de pezuñas hendidas, pero no rumia, tendréislo por impuro."
+  },
+  {
+   "versiculo": 8,
+   "texto": "De la carne de ellos no comeréis, ni tocaréis su cuerpo muerto; tendréislos por impuros."
+  },
+  {
+   "versiculo": 9,
+   "texto": "Esto comeréis de todas las cosas que están en las aguas; todas las cosas que tienen aletas y escamas en las aguas de la mar, y en los ríos, aquellas comeréis;"
+  },
+  {
+   "versiculo": 10,
+   "texto": "Pero todas las cosas que no tienen aletas ni escamas en la mar y en los ríos, así de todo reptil de agua como de toda cosa viviente que está en las aguas, las tendréis en abominación."
+  },
+  {
+   "versiculo": 11,
+   "texto": "Os serán, pues, en abominación; de su carne no comeréis, y abominaréis sus cuerpos muertos."
+  },
+  {
+   "versiculo": 12,
+   "texto": "Todo lo que no tuviere aletas y escamas en las aguas, tendréislo en abominación."
+  },
+  {
+   "versiculo": 13,
+   "texto": "Y de las aves, éstas tendréis en abominación; no se comerán, serán abominación; el águila, el quebrantahuesos, el esmerejón,"
+  },
+  {
+   "versiculo": 14,
+   "texto": "El milano, y el buitre según su especie;"
+  },
+  {
+   "versiculo": 15,
+   "texto": "Todo cuervo según su especie;"
+  },
+  {
+   "versiculo": 16,
+   "texto": "El avestruz, y la lechuza, y el laro, y el gavilán según su especie,"
+  },
+  {
+   "versiculo": 17,
+   "texto": "Y el buho, y el somormujo, y el ibis,"
+  },
+  {
+   "versiculo": 18,
+   "texto": "Y el calamón, y el cisne, y el onocrótalo,"
+  },
+  {
+   "versiculo": 19,
+   "texto": "Y el herodión, y el caradrión, según su especie, y la abubilla, y el murciélago."
+  },
+  {
+   "versiculo": 20,
+   "texto": "Todo reptil alado que anduviere sobre cuatro pies, tendréis en abominación."
+  },
+  {
+   "versiculo": 21,
+   "texto": "Sin embargo esto comeréis de todo reptil alado que anda sobre cuatro pies, que tuviere piernas además de sus pies para saltar con ellas sobre la tierra;"
+  },
+  {
+   "versiculo": 22,
+   "texto": "Estos comeréis de ellos; la langosta según su especie, y el langostín según su especie, y el aregol según su especie, y el haghab según su especie."
+  },
+  {
+   "versiculo": 23,
+   "texto": "Todo reptil alado que tenga cuatro pies, tendréis en abominación."
+  },
+  {
+   "versiculo": 24,
+   "texto": "Y por estas cosas seréis impuros; cualquiera que tocare a sus cuerpos muertos, será impuro hasta la tarde;"
+  },
+  {
+   "versiculo": 25,
+   "texto": "Y cualquiera que llevare de sus cuerpos muertos, lavará sus vestidos, y será impuro hasta la tarde."
+  },
+  {
+   "versiculo": 26,
+   "texto": "Todo animal de pezuña, pero que no tiene pezuña hendida, ni rumia, tendréis por impuro; cualquiera que los tocare será impuro."
+  },
+  {
+   "versiculo": 27,
+   "texto": "Y de todos los animales que andan a cuatro pies, tendréis por impuro cualquiera que ande sobre sus garras; cualquiera que tocare sus cuerpos muertos, será impuro hasta la tarde."
+  },
+  {
+   "versiculo": 28,
+   "texto": "Y el que llevare sus cuerpos muertos, lavará sus vestidos, y será impuro hasta la tarde; habéis de tenerlos por impuros."
+  },
+  {
+   "versiculo": 29,
+   "texto": "Y estos tendréis por impuros de los reptiles que van arrastrando sobre la tierra; la comadreja, y el ratón, y la rana según su especie,"
+  },
+  {
+   "versiculo": 30,
+   "texto": "Y el erizo, y el lagarto, y el caracol, y la babosa, y el topo."
+  },
+  {
+   "versiculo": 31,
+   "texto": "Estos tendréis por impuros de todos los reptiles; cualquiera que los tocare, cuando estuvieren muertos, será impuro hasta la tarde."
+  },
+  {
+   "versiculo": 32,
+   "texto": "Y todo aquello sobre que cayere alguno de ellos después de muertos, será impuro; así vaso de madera, como vestido, o piel, o saco, cualquier instrumento con que se hace obra, será metido en agua, y será impuro hasta la tarde, y así será limpio."
+  },
+  {
+   "versiculo": 33,
+   "texto": "Y toda vasija de barro dentro de la cual cayere alguno de ellos, todo lo que estuviere en ella será impuro, y quebraréis la vasija;"
+  },
+  {
+   "versiculo": 34,
+   "texto": "Toda comida que se come, sobre la cual viniere el agua de tales vasijas, será impura; y toda bebida que se bebiere, será en todas esas vasijas impura;"
+  },
+  {
+   "versiculo": 35,
+   "texto": "Y todo aquello sobre que cayere algo del cuerpo muerto de ellos, será impuro; el horno u hornillos se derribarán; son impuros, y por impuros los tendréis."
+  },
+  {
+   "versiculo": 36,
+   "texto": "Con todo, la fuente y la cisterna donde se recogen aguas, serán limpias; pero lo que hubiere tocado en sus cuerpos muertos será impuro."
+  },
+  {
+   "versiculo": 37,
+   "texto": "Y si cayere de sus cuerpos muertos sobre alguna semilla que se haya de sembrar, será limpia."
+  },
+  {
+   "versiculo": 38,
+   "texto": "Pero si se hubiere puesto agua en la semilla, y cayere de sus cuerpos muertos sobre ella, tendréisla por impura."
+  },
+  {
+   "versiculo": 39,
+   "texto": "Y si algún animal que tuviereis para comer se muriere, el que tocare su cuerpo muerto será impuro hasta la tarde;"
+  },
+  {
+   "versiculo": 40,
+   "texto": "Y el que comiere de su cuerpo muerto, lavará sus vestidos, y será impuro hasta la tarde; asimismo el que sacare su cuerpo muerto, lavará sus vestidos, y será impuro hasta la tarde."
+  },
+  {
+   "versiculo": 41,
+   "texto": "Y todo reptil que va arrastrando sobre la tierra, es abominación; no se comerá."
+  },
+  {
+   "versiculo": 42,
+   "texto": "Todo lo que anda sobre el pecho, y todo lo que anda sobre cuatro o más pies, de todo reptil que anda arrastrando sobre la tierra, no lo comeréis, porque es abominación."
+  },
+  {
+   "versiculo": 43,
+   "texto": "No ensuciéis vuestras personas con ningún reptil que anda arrastrando, ni os contaminéis con ellos, ni seáis impuros por ellos."
+  },
+  {
+   "versiculo": 44,
+   "texto": "Pues que yo soy Jehová vuestro Dios, vosotros por tanto os santificaréis, y seréis santos, porque yo soy santo; así que no ensuciéis vuestras personas con ningún reptil que anduviere arrastrando sobre la tierra."
+  },
+  {
+   "versiculo": 45,
+   "texto": "Porque yo soy Jehová, que os hago subir de la tierra de Egipto para seros por Dios; seréis pues santos, porque yo soy santo."
+  },
+  {
+   "versiculo": 46,
+   "texto": "Esta es la ley de los animales y de las aves, y de todo ser viviente que se mueve en las aguas, y de todo animal que anda arrastrando sobre la tierra;"
+  },
+  {
+   "versiculo": 47,
+   "texto": "Para hacer diferencia entre impuro y limpio, y entre los animales que se pueden comer y los animales que no se pueden comer."
+  }
+ ]
+}

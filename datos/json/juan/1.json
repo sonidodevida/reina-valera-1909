@@ -1,0 +1,212 @@
+{
+ "libro": "Juan",
+ "id": "JHN",
+ "capitulo": 1,
+ "escuchar": "https://sonidodevida.com/biblia/juan/1",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Este era en el principio con Dios."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Todas las cosas por él fueron hechas; y sin él nada de lo que es hecho, fue hecho."
+  },
+  {
+   "versiculo": 4,
+   "texto": "En él estaba la vida, y la vida era la luz de los hombres."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Y la luz en las tinieblas resplandece; pero las tinieblas no la comprendieron."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Fue un hombre enviado de Dios, el cual se llamaba Juan."
+  },
+  {
+   "versiculo": 7,
+   "texto": "Este vino por testimonio, para que diese testimonio de la luz, para que todos creyesen por él."
+  },
+  {
+   "versiculo": 8,
+   "texto": "No era él la luz, sino para que diese testimonio de la luz."
+  },
+  {
+   "versiculo": 9,
+   "texto": "Aquél era la luz verdadera, que alumbra a todo hombre que viene a este mundo."
+  },
+  {
+   "versiculo": 10,
+   "texto": "En el mundo estaba, y el mundo fue hecho por él; y el mundo no le conoció."
+  },
+  {
+   "versiculo": 11,
+   "texto": "A lo suyo vino, y los suyos no le recibieron."
+  },
+  {
+   "versiculo": 12,
+   "texto": "Pero a todos los que le recibieron, les dio potestad de ser hechos hijos de Dios, a los que creen en su nombre;"
+  },
+  {
+   "versiculo": 13,
+   "texto": "Los cuales no son engendrados de sangre, ni de voluntad de carne, ni de voluntad de hombre, pero de Dios."
+  },
+  {
+   "versiculo": 14,
+   "texto": "Y aquel Verbo fue hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad."
+  },
+  {
+   "versiculo": 15,
+   "texto": "Juan dio testimonio de él, y clamó diciendo: Este es del que yo decía: El que viene tras mí, es antes de mí; porque es primero que yo."
+  },
+  {
+   "versiculo": 16,
+   "texto": "Porque de su plenitud tomamos todos, y gracia por gracia."
+  },
+  {
+   "versiculo": 17,
+   "texto": "Porque la ley por Moisés fue dada; pero la gracia y la verdad por Jesucristo fue hecha."
+  },
+  {
+   "versiculo": 18,
+   "texto": "A Dios nadie le vio jamás; el unigénito Hijo, que está en el seno del Padre, él le declaró."
+  },
+  {
+   "versiculo": 19,
+   "texto": "Y éste es el testimonio de Juan, cuando los Judíos enviaron de Jerusalem sacerdotes y Levitas, que le preguntasen; ¿Tú, quién eres?"
+  },
+  {
+   "versiculo": 20,
+   "texto": "Y confesó, y no negó; pero declaró: No soy yo el Cristo."
+  },
+  {
+   "versiculo": 21,
+   "texto": "Y le preguntaron; ¿Qué pues? ¿Eres tú Elías? Dijo; No soy. ¿Eres tú el profeta? Y respondió: No."
+  },
+  {
+   "versiculo": 22,
+   "texto": "Dijéronle; ¿Pues quién eres? para que demos respuesta a los que nos enviaron. ¿Qué dices de ti mismo?"
+  },
+  {
+   "versiculo": 23,
+   "texto": "Dijo; Yo soy la voz del que clama en el desierto; Enderezad el camino del Señor, como dijo Isaías profeta."
+  },
+  {
+   "versiculo": 24,
+   "texto": "Y los que habían sido enviados eran de los Fariseos."
+  },
+  {
+   "versiculo": 25,
+   "texto": "Y preguntáronle, y le dijeron; ¿Por qué pues bautizas, si tú no eres el Cristo, ni Elías, ni el profeta?"
+  },
+  {
+   "versiculo": 26,
+   "texto": "Y Juan les respondió, diciendo: Yo bautizo con agua; pero en medio de vosotros ha estado a quien vosotros no conocéis."
+  },
+  {
+   "versiculo": 27,
+   "texto": "Este es el que ha de venir tras mí, el cual es antes de mí; del cual yo no soy digno de desatar la correa del zapato."
+  },
+  {
+   "versiculo": 28,
+   "texto": "Estas cosas acontecieron en Betábara, de la otra parte del Jordán, donde Juan bautizaba."
+  },
+  {
+   "versiculo": 29,
+   "texto": "El siguiente día ve Juan a Jesús que venía a él, y dice: He aquí el Cordero de Dios, que quita el pecado del mundo."
+  },
+  {
+   "versiculo": 30,
+   "texto": "Este es del que dije; Tras mí viene un hombre, el cual es antes de mí; porque era primero que yo."
+  },
+  {
+   "versiculo": 31,
+   "texto": "Y yo no le conocía; más para que fuese manifestado a Israel, por eso vine yo bautizando con agua."
+  },
+  {
+   "versiculo": 32,
+   "texto": "Y Juan dio testimonio, diciendo; Vi al Espíritu que descendía del cielo como paloma, y reposó sobre él."
+  },
+  {
+   "versiculo": 33,
+   "texto": "Y yo no le conocía; pero el que me envió a bautizar con agua, aquél me dijo: Sobre quien vieres descender el Espíritu, y que reposa sobre él, éste es el que bautiza con Espíritu Santo."
+  },
+  {
+   "versiculo": 34,
+   "texto": "Y yo le vi, y he dado testimonio que éste es el Hijo de Dios."
+  },
+  {
+   "versiculo": 35,
+   "texto": "El siguiente día otra vez estaba Juan, y dos de sus discípulos."
+  },
+  {
+   "versiculo": 36,
+   "texto": "Y mirando a Jesús que andaba por allí, dijo: He aquí el Cordero de Dios."
+  },
+  {
+   "versiculo": 37,
+   "texto": "Y oyéronle los dos discípulos hablar, y siguieron a Jesús."
+  },
+  {
+   "versiculo": 38,
+   "texto": "Y volviéndose Jesús, y viéndolos seguirle, díceles: ¿Qué buscáis? Y ellos le dijeron: Rabbí (que declarado quiere decir Maestro) ¿dónde moras?"
+  },
+  {
+   "versiculo": 39,
+   "texto": "Díceles; Venid y ved. Vinieron, y vieron donde moraba, y quedáronse con él aquel día; porque era como la hora de las diez."
+  },
+  {
+   "versiculo": 40,
+   "texto": "Era Andrés, hermano de Simón Pedro, uno de los dos que habían oído de Juan, y le habían seguido."
+  },
+  {
+   "versiculo": 41,
+   "texto": "Este halló primero a su hermano Simón, y le dijo: Hemos hallado al Mesías (que declarado es, el Cristo)."
+  },
+  {
+   "versiculo": 42,
+   "texto": "Y le trajo a Jesús. Y mirándole Jesús, dijo: Tú eres Simón, hijo de Jonás; tú serás llamado Cefas (que quiere decir, Piedra)."
+  },
+  {
+   "versiculo": 43,
+   "texto": "El siguiente día quiso Jesús ir a Galilea, y halla a Felipe, al cual dijo: Sígueme."
+  },
+  {
+   "versiculo": 44,
+   "texto": "Y era Felipe de Betsaida, la ciudad de Andrés y de Pedro."
+  },
+  {
+   "versiculo": 45,
+   "texto": "Felipe halló a Natanael, y dícele; Hemos hallado a aquel de quien escribió Moisés en la ley, y los profetas: a Jesús, el hijo de José, de Nazaret."
+  },
+  {
+   "versiculo": 46,
+   "texto": "Y le dijo Natanael: ¿De Nazaret puede haber algo de bueno? Dícele Felipe; Ven y ve."
+  },
+  {
+   "versiculo": 47,
+   "texto": "Jesús vio venir a sí a Natanael, y dijo de él: He aquí un verdadero Israelita, en el cual no hay engaño."
+  },
+  {
+   "versiculo": 48,
+   "texto": "Dícele Natanael; ¿De dónde me conoces? Respondió Jesús, y le dijo: Antes que Felipe te llamara, cuando estabas debajo de la higuera te vi."
+  },
+  {
+   "versiculo": 49,
+   "texto": "Respondió Natanael, y le dijo: Rabbí, tú eres el Hijo de Dios; tú eres el Rey de Israel."
+  },
+  {
+   "versiculo": 50,
+   "texto": "Respondió Jesús y le dijo: ¿Porque te dije, te vi debajo de la higuera, crees? cosas mayores que éstas verás."
+  },
+  {
+   "versiculo": 51,
+   "texto": "Y dícele; De cierto, de cierto os digo; De aquí adelante veréis el cielo abierto, y los ángeles de Dios que suben y descienden sobre el Hijo del hombre."
+  }
+ ]
+}

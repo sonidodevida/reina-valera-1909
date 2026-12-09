@@ -1,0 +1,24 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 123,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/123",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Cántico gradual. A ti que habitas en los cielos, alcé mis ojos."
+  },
+  {
+   "versiculo": 2,
+   "texto": "He aquí como los ojos de los siervos miran a la mano de sus señores, y como los ojos de la sierva a la mano de su señora; así nuestros ojos miran a Jehová nuestro Dios, hasta que haya misericordia de nosotros."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Ten misericordia de nosotros, oh Jehová, ten misericordia de nosotros; porque estamos muy hartos de menosprecio."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Muy harta está nuestra alma de la burla de los holgados, y del menosprecio de los soberbios."
+  }
+ ]
+}

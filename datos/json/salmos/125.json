@@ -1,0 +1,28 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 125,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/125",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Cántico gradual. Los que confían en Jehová son como el monte de Sión, que no deslizará; estará para siempre."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Como Jerusalem tiene montes alrededor de ella, así Jehová alrededor de su pueblo desde ahora y para siempre."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Porque no reposará la vara de la impiedad sobre la suerte de los justos; porque no extiendan los justos sus manos a la iniquidad."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Haz bien, oh Jehová, a los buenos, y a los que son rectos en sus corazones."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Pero a los que se apartan tras sus perversidades, Jehová los llevará con los que obran iniquidad; y paz sea sobre Israel."
+  }
+ ]
+}

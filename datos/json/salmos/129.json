@@ -1,0 +1,40 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 129,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/129",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Cántico gradual. Mucho me han angustiado desde mi juventud, puede decir ahora Israel;"
+  },
+  {
+   "versiculo": 2,
+   "texto": "Mucho me han angustiado desde mi juventud; pero no prevalecieron contra mí."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Sobre mis espaldas araron los aradores; hicieron largos surcos."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Jehová es justo; cortó las coyundas de los impíos."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Serán avergonzados y vueltos atrás todos los que aborrecen a Sión."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Serán como la hierba de los tejados, que se seca antes que crezca;"
+  },
+  {
+   "versiculo": 7,
+   "texto": "De la cual no llenó segador su mano, ni sus brazos el que hace manojos."
+  },
+  {
+   "versiculo": 8,
+   "texto": "Ni dijeron los que pasaban: Bendición de Jehová sea sobre vosotros; os bendecimos en el nombre de Jehová."
+  }
+ ]
+}

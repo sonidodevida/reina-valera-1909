@@ -1,0 +1,32 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 13,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/13",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Al Músico principal; Salmo de David. ¿Hasta cuándo, Jehová? ¿me olvidarás para siempre? ¿hasta cuándo esconderás tu rostro de mí?"
+  },
+  {
+   "versiculo": 2,
+   "texto": "¿Hasta cuándo pondré consejos en mi alma, con ansiedad en mi corazón cada día? ¿Hasta cuándo será enaltecido mi enemigo sobre mí?"
+  },
+  {
+   "versiculo": 3,
+   "texto": "Mira, óyeme, Jehová Dios mío; alumbra mis ojos, porque no duerma en muerte;"
+  },
+  {
+   "versiculo": 4,
+   "texto": "Porque no diga mi enemigo, Vencílo; mis enemigos se alegrarán, si yo resbalare."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Pero yo en tu misericordia he confiado; alegraráse mi corazón en tu salvación."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Cantaré a Jehová, porque me ha hecho bien."
+  }
+ ]
+}

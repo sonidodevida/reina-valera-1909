@@ -1,0 +1,40 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 130,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/130",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Cántico gradual. De los profundos, oh Jehová, a ti clamo."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Señor, oye mi voz; estén atentos tus oídos a la voz de mi súplica."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Jah, si mirares a los pecados, ¿quién, oh Señor, podrá mantenerse?"
+  },
+  {
+   "versiculo": 4,
+   "texto": "Sin embargo hay perdón cerca de ti, para que seas temido."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Esperé yo a Jehová, esperó mi alma; en su palabra he esperado."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Mi alma espera a Jehová más que los centinelas a la mañana, más que los vigilantes a la mañana."
+  },
+  {
+   "versiculo": 7,
+   "texto": "Espere Israel a Jehová; porque en Jehová hay misericordia, y abundante redención con él."
+  },
+  {
+   "versiculo": 8,
+   "texto": "Y él redimirá a Israel de todos sus pecados."
+  }
+ ]
+}

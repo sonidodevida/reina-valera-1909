@@ -1,0 +1,32 @@
+{
+ "libro": "Malaquías",
+ "id": "MAL",
+ "capitulo": 4,
+ "escuchar": "https://sonidodevida.com/biblia/malaquias/4",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Porque he aquí, viene el día ardiente como un horno; y todos los soberbios, y todos los que hacen maldad, serán estopa; y aquel día que vendrá, los abrasará, ha dicho Jehová de los ejércitos, el cual no les dejará ni raíz ni rama."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Pero a vosotros los que teméis mi nombre, nacerá el Sol de justicia, y en sus alas traerá salvación; y saldréis, y saltaréis como becerros de la manada."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Y pisotearéis a los malos, los cuales serán ceniza bajo las plantas de vuestros pies, en el día que yo hago, ha dicho Jehová de los ejércitos."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Acordaos de la ley de Moisés mi siervo, al cual encargué en Horeb ordenanzas y leyes para todo Israel."
+  },
+  {
+   "versiculo": 5,
+   "texto": "He aquí, yo os envío a Elías el profeta, antes que venga el día de Jehová grande y terrible."
+  },
+  {
+   "versiculo": 6,
+   "texto": "El convertirá el corazón de los padres a los hijos, y el corazón de los hijos a los padres; no sea que yo venga, y con destrucción hiera la tierra."
+  }
+ ]
+}

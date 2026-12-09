@@ -1,0 +1,28 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 93,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/93",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Jehová reina, se vistió de magnificencia, se vistió Jehová, Se ciñó de fortaleza; afirmó también el mundo, que no se moverá."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Firme es tu trono desde entonces; tú eres eternamente."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Alzaron los ríos, oh Jehová, alzaron los ríos su sonido; alzaron los ríos sus ondas."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Jehová en las alturas es más poderoso que el estruendo de las muchas aguas, más que las recias ondas de la mar."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Tus testimonios son muy firmes; la santidad conviene a tu casa, oh Jehová, por los siglos y para siempre."
+  }
+ ]
+}

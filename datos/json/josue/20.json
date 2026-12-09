@@ -1,0 +1,44 @@
+{
+ "libro": "Josué",
+ "id": "JOS",
+ "capitulo": 20,
+ "escuchar": "https://sonidodevida.com/biblia/josue/20",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Y habló Jehová a Josué, diciendo;"
+  },
+  {
+   "versiculo": 2,
+   "texto": "Habla a los hijos de Israel, diciendo; Señalaos las ciudades de refugio, de las cuales yo os hablé por Moisés;"
+  },
+  {
+   "versiculo": 3,
+   "texto": "Para que se acoja allí el homicida que matare a alguno por yerro y no a sabiendas; que os sean por acogimiento del cercano del muerto."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Y el que se acogiere a alguna de aquellas ciudades, presentaráse a la puerta de la ciudad, y dirá sus causas, oyéndolo los ancianos de aquella ciudad; y ellos le recibirán consigo dentro de la ciudad, y le darán lugar que habite con ellos."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Y cuando el cercano del muerto le siguiere, no entregarán en su mano al homicida, por cuanto hirió a su prójimo por yerro, ni tuvo con él antes enemistad."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Y quedará en aquella ciudad hasta que parezca en juicio delante del ayuntamiento, hasta la muerte del gran sacerdote que fuere en aquel tiempo; entonces el homicida tornará y vendrá a su ciudad y a su casa y a la ciudad de donde huyó."
+  },
+  {
+   "versiculo": 7,
+   "texto": "Entonces señalaron a Cedes en Galilea, en el monte de Neftalí, y a Sichêm en el monte de Efraín, y a Quiriath-arba, que es Hebrón, en el monte de Judá."
+  },
+  {
+   "versiculo": 8,
+   "texto": "Y de la otra parte del Jordán de Jericó, al oriente, señalaron a Beser en el desierto, en la llanura de la tribu de Rubén, y a Ramoth en Galaad de la tribu de Gad, y a Gaulón en Basán de la tribu de Manasés."
+  },
+  {
+   "versiculo": 9,
+   "texto": "Estas fueron las ciudades señaladas para todos los hijos de Israel, y para el extranjero que morase entre ellos, para que se acogiese a ellas cualquiera que hiriese hombre por yerro, y no muriese por mano del cercano del muerto, hasta que compareciese delante del ayuntamiento."
+  }
+ ]
+}

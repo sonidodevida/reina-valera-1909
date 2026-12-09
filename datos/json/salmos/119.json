@@ -1,0 +1,712 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 119,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/119",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Aleph. Bienaventurados los perfectos de camino; los que andan en la ley de Jehová."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Bienaventurados los que guardan sus testimonios, y con todo el corazón le buscan;"
+  },
+  {
+   "versiculo": 3,
+   "texto": "Pues no hacen iniquidad los que andan en sus caminos."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Tú encargaste que sean muy guardados tus mandamientos."
+  },
+  {
+   "versiculo": 5,
+   "texto": "¡Ojalá fuesen ordenados mis caminos a observar tus estatutos!"
+  },
+  {
+   "versiculo": 6,
+   "texto": "Entonces no sería yo avergonzado, cuando atendiese a todos tus mandamientos."
+  },
+  {
+   "versiculo": 7,
+   "texto": "Te alabaré con rectitud de corazón, cuando aprendiere los juicios de tu justicia."
+  },
+  {
+   "versiculo": 8,
+   "texto": "Tus estatutos guardaré; no me dejes enteramente."
+  },
+  {
+   "versiculo": 9,
+   "texto": "Beth ¿Con qué limpiará el joven su camino? Con guardar tu palabra."
+  },
+  {
+   "versiculo": 10,
+   "texto": "Con todo mi corazón te he buscado; no me dejes divagar de tus mandamientos."
+  },
+  {
+   "versiculo": 11,
+   "texto": "En mi corazón he guardado tus dichos, para no pecar contra ti."
+  },
+  {
+   "versiculo": 12,
+   "texto": "Bendito tú, oh Jehová; enséñame tus estatutos."
+  },
+  {
+   "versiculo": 13,
+   "texto": "Con mis labios he contado todos los juicios de tu boca."
+  },
+  {
+   "versiculo": 14,
+   "texto": "Heme gozado en el camino de tus testimonios, como sobre toda riqueza."
+  },
+  {
+   "versiculo": 15,
+   "texto": "En tus mandamientos meditaré, consideraré tus caminos."
+  },
+  {
+   "versiculo": 16,
+   "texto": "Recrearéme en tus estatutos; no me olvidaré de tus palabras."
+  },
+  {
+   "versiculo": 17,
+   "texto": "Gimel. Haz bien a tu siervo; que viva y guarde tu palabra."
+  },
+  {
+   "versiculo": 18,
+   "texto": "Abre mis ojos, y miraré las maravillas de tu ley."
+  },
+  {
+   "versiculo": 19,
+   "texto": "Advenedizo soy yo en la tierra; no encubras de mí tus mandamientos."
+  },
+  {
+   "versiculo": 20,
+   "texto": "Quebrantada está mi alma de desear tus juicios en todo tiempo."
+  },
+  {
+   "versiculo": 21,
+   "texto": "Destruiste a los soberbios malditos, que se desvían de tus mandamientos."
+  },
+  {
+   "versiculo": 22,
+   "texto": "Aparta de mí vergüenza y menosprecio; porque tus testimonios he guardado."
+  },
+  {
+   "versiculo": 23,
+   "texto": "Príncipes también se sentaron y hablaron contra mí; pero tu siervo meditaba en tus estatutos."
+  },
+  {
+   "versiculo": 24,
+   "texto": "Pues tus testimonios son mis deleites, y mis consejeros."
+  },
+  {
+   "versiculo": 25,
+   "texto": "Daleth. Se pegó al polvo mi alma; vivifícame según tu palabra."
+  },
+  {
+   "versiculo": 26,
+   "texto": "Mis caminos te conté, y me has respondido; enséñame tus estatutos."
+  },
+  {
+   "versiculo": 27,
+   "texto": "Hazme entender el camino de tus mandamientos, y hablaré de tus maravillas."
+  },
+  {
+   "versiculo": 28,
+   "texto": "Deshácese mi alma de ansiedad; corrobórame según tu palabra."
+  },
+  {
+   "versiculo": 29,
+   "texto": "Aparta de mí camino de mentira; y hazme la gracia de tu ley."
+  },
+  {
+   "versiculo": 30,
+   "texto": "Escogí el camino de la verdad; he puesto tus juicios delante de mí."
+  },
+  {
+   "versiculo": 31,
+   "texto": "Me he allegado a tus testimonios; oh Jehová, no me avergüences."
+  },
+  {
+   "versiculo": 32,
+   "texto": "Por el camino de tus mandamientos correré, cuando ensanchares mi corazón."
+  },
+  {
+   "versiculo": 33,
+   "texto": "He. Enséñame, oh Jehová, el camino de tus estatutos, y guardarélo hasta el fin."
+  },
+  {
+   "versiculo": 34,
+   "texto": "Dame entendimiento, y guardaré tu ley; y la observaré de todo corazón."
+  },
+  {
+   "versiculo": 35,
+   "texto": "Guíame por la senda de tus mandamientos; porque en ella tengo mi voluntad."
+  },
+  {
+   "versiculo": 36,
+   "texto": "Inclina mi corazón a tus testimonios, y no a la avaricia."
+  },
+  {
+   "versiculo": 37,
+   "texto": "Aparta mis ojos, que no vean la vanidad; avívame en tu camino."
+  },
+  {
+   "versiculo": 38,
+   "texto": "Confirma tu palabra a tu siervo, que te teme."
+  },
+  {
+   "versiculo": 39,
+   "texto": "Quita de mí la vergüenza que he temido; porque buenos son tus juicios."
+  },
+  {
+   "versiculo": 40,
+   "texto": "He aquí yo he codiciado tus mandamientos; vivifícame en tu justicia."
+  },
+  {
+   "versiculo": 41,
+   "texto": "Vau. Y venga a mí tu misericordia, oh Jehová; tu salvación, conforme a tu dicho."
+  },
+  {
+   "versiculo": 42,
+   "texto": "Y daré por respuesta a mi avergonzador, que en tu palabra he confiado."
+  },
+  {
+   "versiculo": 43,
+   "texto": "Y no quites de mi boca en ningún tiempo la palabra de verdad; porque a tu juicio espero."
+  },
+  {
+   "versiculo": 44,
+   "texto": "Y guardaré tu ley siempre, por siglo de siglo."
+  },
+  {
+   "versiculo": 45,
+   "texto": "Y andaré en anchura, porque busqué tus mandamientos."
+  },
+  {
+   "versiculo": 46,
+   "texto": "Y hablaré de tus testimonios delante de los reyes, y no me avergonzaré."
+  },
+  {
+   "versiculo": 47,
+   "texto": "Y deleitaréme en tus mandamientos, que he amado."
+  },
+  {
+   "versiculo": 48,
+   "texto": "Alzaré asimismo mis manos a tus mandamientos, que amé; y meditaré en tus estatutos."
+  },
+  {
+   "versiculo": 49,
+   "texto": "Zain. Acuérdate de la palabra dada a tu siervo, en la cual me has hecho esperar."
+  },
+  {
+   "versiculo": 50,
+   "texto": "Esta es mi consuelo en mi aflicción; porque tu dicho me ha vivificado."
+  },
+  {
+   "versiculo": 51,
+   "texto": "Los soberbios se burlaron mucho de mí; pero no me he apartado de tu ley."
+  },
+  {
+   "versiculo": 52,
+   "texto": "Acordéme, oh Jehová, de tus juicios antiguos, y consoléme."
+  },
+  {
+   "versiculo": 53,
+   "texto": "Horror se apoderó de mí, a causa de los impíos que dejan tu ley."
+  },
+  {
+   "versiculo": 54,
+   "texto": "Cánticos me fueron tus estatutos en la mansión de mis peregrinaciones."
+  },
+  {
+   "versiculo": 55,
+   "texto": "Acordéme en la noche de tu nombre, oh Jehová, y guardé tu ley."
+  },
+  {
+   "versiculo": 56,
+   "texto": "Esto tuve, porque guardaba tus mandamientos."
+  },
+  {
+   "versiculo": 57,
+   "texto": "Cheth. Mi porción, oh Jehová, dije, será guardar tus palabras."
+  },
+  {
+   "versiculo": 58,
+   "texto": "Tu presencia supliqué de todo corazón; ten misericordia de mí según tu palabra."
+  },
+  {
+   "versiculo": 59,
+   "texto": "Consideré mis caminos, y torné mis pies a tus testimonios."
+  },
+  {
+   "versiculo": 60,
+   "texto": "Apresuréme, y no me retardé en guardar tus mandamientos."
+  },
+  {
+   "versiculo": 61,
+   "texto": "Compañías de impíos me han robado; pero no me he olvidado de tu ley."
+  },
+  {
+   "versiculo": 62,
+   "texto": "A media noche me levantaba a alabarte sobre los juicios de tu justicia."
+  },
+  {
+   "versiculo": 63,
+   "texto": "Compañero soy yo de todos los que te temieren y guardaren tus mandamientos."
+  },
+  {
+   "versiculo": 64,
+   "texto": "De tu misericordia, oh Jehová, está llena la tierra; enséñame tus estatutos."
+  },
+  {
+   "versiculo": 65,
+   "texto": "Teth. Bien has hecho con tu siervo, oh Jehová, conforme a tu palabra."
+  },
+  {
+   "versiculo": 66,
+   "texto": "Enséñame bondad de sentido y sabiduría; porque tus mandamientos he creído."
+  },
+  {
+   "versiculo": 67,
+   "texto": "Antes que fuera yo humillado, descarriado andaba; pero ahora guardo tu palabra."
+  },
+  {
+   "versiculo": 68,
+   "texto": "Bueno eres tú, y bienhechor; enséñame tus estatutos."
+  },
+  {
+   "versiculo": 69,
+   "texto": "Contra mí forjaron mentira los soberbios; pero yo guardaré de todo corazón tus mandamientos."
+  },
+  {
+   "versiculo": 70,
+   "texto": "Se engrasó el corazón de ellos como sebo; pero yo en tu ley me he deleitado."
+  },
+  {
+   "versiculo": 71,
+   "texto": "Bueno me es haber sido humillado, para que aprenda tus estatutos."
+  },
+  {
+   "versiculo": 72,
+   "texto": "Mejor me es la ley de tu boca, que millares de oro y plata."
+  },
+  {
+   "versiculo": 73,
+   "texto": "Jod. Tus manos me hicieron y me formaron; hazme entender, y aprenderé tus mandamientos."
+  },
+  {
+   "versiculo": 74,
+   "texto": "Los que te temen, me verán, y se alegrarán; porque en tu palabra he esperado."
+  },
+  {
+   "versiculo": 75,
+   "texto": "Conozco, oh Jehová, que tus juicios son justicia, y que conforme a tu fidelidad me afligiste."
+  },
+  {
+   "versiculo": 76,
+   "texto": "Sea ahora tu misericordia para consolarme, conforme a lo que has dicho a tu siervo."
+  },
+  {
+   "versiculo": 77,
+   "texto": "Vengan a mí tus misericordias, y viva; porque tu ley es mi deleite."
+  },
+  {
+   "versiculo": 78,
+   "texto": "Sean avergonzados los soberbios, porque sin causa me han calumniado; yo sin embargo, meditaré en tus mandamientos."
+  },
+  {
+   "versiculo": 79,
+   "texto": "Tórnense a mí los que te temen y conocen tus testimonios."
+  },
+  {
+   "versiculo": 80,
+   "texto": "Sea mi corazón íntegro en tus estatutos; porque no sea yo avergonzado."
+  },
+  {
+   "versiculo": 81,
+   "texto": "Caph. Desfallece mi alma por tu salvación, esperando en tu palabra."
+  },
+  {
+   "versiculo": 82,
+   "texto": "Desfallecieron mis ojos por tu palabra, diciendo; ¿Cuándo me consolarás?"
+  },
+  {
+   "versiculo": 83,
+   "texto": "Porque estoy como el odre al humo; pero no he olvidado tus estatutos."
+  },
+  {
+   "versiculo": 84,
+   "texto": "¿Cuántos son los días de tu siervo? ¿cuándo harás juicio contra los que me persiguen?"
+  },
+  {
+   "versiculo": 85,
+   "texto": "Los soberbios me han cavado hoyos; pero no obran según tu ley."
+  },
+  {
+   "versiculo": 86,
+   "texto": "Todos tus mandamientos son verdad; sin causa me persiguen; ayúdame."
+  },
+  {
+   "versiculo": 87,
+   "texto": "Casi me han echado por tierra; pero yo no he dejado tus mandamientos."
+  },
+  {
+   "versiculo": 88,
+   "texto": "Vivifícame conforme a tu misericordia; y guardaré los testimonios de tu boca."
+  },
+  {
+   "versiculo": 89,
+   "texto": "Lamed. Para siempre, oh Jehová, permanece tu palabra en los cielos."
+  },
+  {
+   "versiculo": 90,
+   "texto": "Por generación y generación es tu verdad; tú afirmaste la tierra, y persevera."
+  },
+  {
+   "versiculo": 91,
+   "texto": "Por tu ordenación perseveran hasta hoy las cosas creadas; porque todas ellas te sirven."
+  },
+  {
+   "versiculo": 92,
+   "texto": "Si tu ley no hubiese sido mis delicias, ya en mi aflicción hubiera perecido."
+  },
+  {
+   "versiculo": 93,
+   "texto": "Nunca jamás me olvidaré de tus mandamientos; porque con ellos me has vivificado."
+  },
+  {
+   "versiculo": 94,
+   "texto": "Tuyo soy yo, guárdame; porque he buscado tus mandamientos."
+  },
+  {
+   "versiculo": 95,
+   "texto": "Los impíos me han aguardado para destruirme; pero yo entenderé en tus testimonios."
+  },
+  {
+   "versiculo": 96,
+   "texto": "A toda perfección he visto fin; ancho sobremanera es tu mandamiento."
+  },
+  {
+   "versiculo": 97,
+   "texto": "Mem ¡Cuánto amo yo tu ley! todo el día es ella mi meditación."
+  },
+  {
+   "versiculo": 98,
+   "texto": "Me has hecho más sabio que mis enemigos con tus mandamientos; porque me son eternos."
+  },
+  {
+   "versiculo": 99,
+   "texto": "Más que todos mis enseñadores he entendido; porque tus testimonios son mi meditación."
+  },
+  {
+   "versiculo": 100,
+   "texto": "Más que los viejos he entendido, porque he guardado tus mandamientos."
+  },
+  {
+   "versiculo": 101,
+   "texto": "De todo mal camino contuve mis pies, para guardar tu palabra."
+  },
+  {
+   "versiculo": 102,
+   "texto": "No me aparté de tus juicios; porque tú me enseñaste."
+  },
+  {
+   "versiculo": 103,
+   "texto": "¡Cuán dulces son a mi paladar tus palabras! más que la miel a mi boca."
+  },
+  {
+   "versiculo": 104,
+   "texto": "De tus mandamientos he adquirido inteligencia; por tanto he aborrecido todo camino de mentira."
+  },
+  {
+   "versiculo": 105,
+   "texto": "Nun. Lámpara es a mis pies tu palabra, y lumbrera a mi camino."
+  },
+  {
+   "versiculo": 106,
+   "texto": "Juré y ratifiqué el guardar los juicios de tu justicia."
+  },
+  {
+   "versiculo": 107,
+   "texto": "Afligido estoy en gran manera; oh Jehová, vivifícame conforme a tu palabra."
+  },
+  {
+   "versiculo": 108,
+   "texto": "Te ruego, oh Jehová, te sean agradables los sacrificios voluntarios de mi boca; y enséñame tus juicios."
+  },
+  {
+   "versiculo": 109,
+   "texto": "De continuo está mi alma en mi mano; pero no me he olvidado de tu ley."
+  },
+  {
+   "versiculo": 110,
+   "texto": "Pusiéronme lazo los impíos; sin embargo yo no me desvié de tus mandamientos."
+  },
+  {
+   "versiculo": 111,
+   "texto": "Por heredad he tomado tus testimonios para siempre; porque son el gozo de mi corazón."
+  },
+  {
+   "versiculo": 112,
+   "texto": "Mi corazón incliné a poner por obra tus estatutos de continuo, hasta el fin."
+  },
+  {
+   "versiculo": 113,
+   "texto": "Samech. Los pensamientos vanos aborrezco; pero amo tu ley."
+  },
+  {
+   "versiculo": 114,
+   "texto": "Mi escondedero y mi escudo eres tú; en tu palabra he esperado."
+  },
+  {
+   "versiculo": 115,
+   "texto": "Apartaos de mí, malignos; pues yo guardaré los mandamientos de mi Dios."
+  },
+  {
+   "versiculo": 116,
+   "texto": "Susténtame conforme a tu palabra, y viviré; y no me avergüences de mi esperanza."
+  },
+  {
+   "versiculo": 117,
+   "texto": "Sostenme, y seré salvo; y deleitaréme siempre en tus estatutos."
+  },
+  {
+   "versiculo": 118,
+   "texto": "Hollaste a todos los que se desvían de tus estatutos; porque mentira es su engaño."
+  },
+  {
+   "versiculo": 119,
+   "texto": "Como escorias hiciste consumir a todos los impíos de la tierra; por tanto yo he amado tus testimonios."
+  },
+  {
+   "versiculo": 120,
+   "texto": "Mi carne se ha extremecido por temor de ti; y de tus juicios tengo miedo."
+  },
+  {
+   "versiculo": 121,
+   "texto": "Ain. Juicio y justicia he hecho; no me dejes a mis opresores."
+  },
+  {
+   "versiculo": 122,
+   "texto": "Responde por tu siervo para bien; no me hagan violencia los soberbios."
+  },
+  {
+   "versiculo": 123,
+   "texto": "Mis ojos desfallecieron por tu salvación, y por el dicho de tu justicia."
+  },
+  {
+   "versiculo": 124,
+   "texto": "Haz con tu siervo según tu misericordia, y enséñame tus estatutos."
+  },
+  {
+   "versiculo": 125,
+   "texto": "Tu siervo soy yo, dame entendimiento; para que sepa tus testimonios."
+  },
+  {
+   "versiculo": 126,
+   "texto": "Tiempo es de hacer, oh Jehová; disipado han tu ley."
+  },
+  {
+   "versiculo": 127,
+   "texto": "Por eso he amado tus mandamientos más que el oro, y más que oro muy puro."
+  },
+  {
+   "versiculo": 128,
+   "texto": "Por eso todos los mandamientos de todas las cosas estimé rectos; aborrecí todo camino de mentira."
+  },
+  {
+   "versiculo": 129,
+   "texto": "Pe. Maravillosos son tus testimonios; por tanto los ha guardado mi alma."
+  },
+  {
+   "versiculo": 130,
+   "texto": "El principio de tus palabras alumbra; hace entender a los simples."
+  },
+  {
+   "versiculo": 131,
+   "texto": "Mi boca abrí y suspiré; porque deseaba tus mandamientos."
+  },
+  {
+   "versiculo": 132,
+   "texto": "Mírame, y ten misericordia de mí, como acostumbras con los que aman tu nombre."
+  },
+  {
+   "versiculo": 133,
+   "texto": "Ordena mis pasos con tu palabra; y ninguna iniquidad se enseñoree de mí."
+  },
+  {
+   "versiculo": 134,
+   "texto": "Redímeme de la violencia de los hombres; y guardaré tus mandamientos."
+  },
+  {
+   "versiculo": 135,
+   "texto": "Haz que tu rostro resplandezca sobre tu siervo; y enséñame tus estatutos."
+  },
+  {
+   "versiculo": 136,
+   "texto": "Ríos de agua descendieron de mis ojos, porque no guardaban tu ley."
+  },
+  {
+   "versiculo": 137,
+   "texto": "Tzaddi. Justo eres tú, oh Jehová, y rectos tus juicios."
+  },
+  {
+   "versiculo": 138,
+   "texto": "Tus testimonios, que has recomendado, son rectos y muy fieles."
+  },
+  {
+   "versiculo": 139,
+   "texto": "Mi celo me ha consumido; porque mis enemigos se olvidaron de tus palabras."
+  },
+  {
+   "versiculo": 140,
+   "texto": "Sumamente acendrada es tu palabra; y la ama tu siervo."
+  },
+  {
+   "versiculo": 141,
+   "texto": "Pequeño soy yo y desechado; pero no me he olvidado de tus mandamientos."
+  },
+  {
+   "versiculo": 142,
+   "texto": "Tu justicia es justicia eterna, y tu ley la verdad."
+  },
+  {
+   "versiculo": 143,
+   "texto": "Aflicción y angustia me hallaron; pero tus mandamientos fueron mis deleites."
+  },
+  {
+   "versiculo": 144,
+   "texto": "Justicia eterna son tus testimonios; dame entendimiento, y viviré."
+  },
+  {
+   "versiculo": 145,
+   "texto": "Coph. Clamé con todo mi corazón; respóndeme, Jehová, y guardaré tus estatutos."
+  },
+  {
+   "versiculo": 146,
+   "texto": "A ti clamé; sálvame, y guardaré tus testimonios."
+  },
+  {
+   "versiculo": 147,
+   "texto": "Anticipéme al alba, y clamé; esperé en tu palabra."
+  },
+  {
+   "versiculo": 148,
+   "texto": "Previnieron mis ojos las vigilias de la noche, para meditar en tus dichos."
+  },
+  {
+   "versiculo": 149,
+   "texto": "Oye mi voz conforme a tu misericordia; oh Jehová, vivifícame conforme a tu juicio."
+  },
+  {
+   "versiculo": 150,
+   "texto": "Acercáronse a la maldad los que me persiguen; alejáronse de tu ley."
+  },
+  {
+   "versiculo": 151,
+   "texto": "Cercano estás tú, oh Jehová; y todos tus mandamientos son verdad."
+  },
+  {
+   "versiculo": 152,
+   "texto": "Ya ha mucho que he entendido de tus mandamientos, que para siempre los fundaste."
+  },
+  {
+   "versiculo": 153,
+   "texto": "Resh. Mira mi aflicción, y líbrame; porque de tu ley no me he olvidado."
+  },
+  {
+   "versiculo": 154,
+   "texto": "Aboga mi causa, y redímeme; vivifícame con tu dicho."
+  },
+  {
+   "versiculo": 155,
+   "texto": "Lejos está de los impíos la salvación; porque no buscan tus estatutos."
+  },
+  {
+   "versiculo": 156,
+   "texto": "Muchas son tus misericordias, oh Jehová; vivifícame conforme a tus juicios."
+  },
+  {
+   "versiculo": 157,
+   "texto": "Muchos son mis perseguidores y mis enemigos; pero de tus testimonios no me he apartado."
+  },
+  {
+   "versiculo": 158,
+   "texto": "Veía a los transgresores, y carcomíame; porque no guardaban tus palabras."
+  },
+  {
+   "versiculo": 159,
+   "texto": "Mira, oh Jehová, que amo tus mandamientos; vivifícame conforme a tu misericordia."
+  },
+  {
+   "versiculo": 160,
+   "texto": "El principio de tu palabra es verdad; y eterno es todo juicio de tu justicia."
+  },
+  {
+   "versiculo": 161,
+   "texto": "Sin. Príncipes me han perseguido sin causa; pero mi corazón tuvo temor de tus palabras."
+  },
+  {
+   "versiculo": 162,
+   "texto": "Me gozo yo en tu palabra, como el que halla muchos despojos."
+  },
+  {
+   "versiculo": 163,
+   "texto": "La mentira aborrezco y abomino; tu ley amo."
+  },
+  {
+   "versiculo": 164,
+   "texto": "Siete veces al día te alabo sobre los juicios de tu justicia."
+  },
+  {
+   "versiculo": 165,
+   "texto": "Mucha paz tienen los que aman tu ley; y no hay para ellos tropiezo."
+  },
+  {
+   "versiculo": 166,
+   "texto": "Tu salvación he esperado, oh Jehová; y tus mandamientos he puesto por obra."
+  },
+  {
+   "versiculo": 167,
+   "texto": "Mi alma ha guardado tus testimonios, y helos amado en gran manera."
+  },
+  {
+   "versiculo": 168,
+   "texto": "He guardado tus mandamientos y tus testimonios; porque todos mis caminos están delante de ti."
+  },
+  {
+   "versiculo": 169,
+   "texto": "Tau. Acérquese mi clamor delante de ti, oh Jehová; dame entendimiento conforme a tu palabra."
+  },
+  {
+   "versiculo": 170,
+   "texto": "Venga mi oración delante de ti; líbrame conforme a tu dicho."
+  },
+  {
+   "versiculo": 171,
+   "texto": "Mis labios rebosarán alabanza, cuando me enseñares tus estatutos."
+  },
+  {
+   "versiculo": 172,
+   "texto": "Hablará mi lengua tus dichos; porque todos tus mandamientos son justicia."
+  },
+  {
+   "versiculo": 173,
+   "texto": "Sea tu mano en mi socorro; porque tus mandamientos he escogido."
+  },
+  {
+   "versiculo": 174,
+   "texto": "Deseado he tu salvación, oh Jehová; y tu ley es mi delicia."
+  },
+  {
+   "versiculo": 175,
+   "texto": "Viva mi alma y alábete; y tus juicios me ayuden."
+  },
+  {
+   "versiculo": 176,
+   "texto": "Yo anduve errante como oveja extraviada; busca a tu siervo; porque no me he olvidado de tus mandamientos."
+  }
+ ]
+}

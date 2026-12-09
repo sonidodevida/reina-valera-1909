@@ -1,0 +1,44 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 113,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/113",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Aleluya. Alabad, siervos de Jehová, alabad el nombre de Jehová."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Sea el nombre de Jehová bendito, desde ahora y para siempre."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Desde el nacimiento del sol hasta donde se pone, sea alabado el nombre de Jehová."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Alto sobre todas las naciones es Jehová; sobre los cielos su gloria."
+  },
+  {
+   "versiculo": 5,
+   "texto": "¿Quién como Jehová nuestro Dios, que ha enaltecido su habitación,"
+  },
+  {
+   "versiculo": 6,
+   "texto": "Que se humilla a mirar en el cielo y en la tierra?"
+  },
+  {
+   "versiculo": 7,
+   "texto": "El levanta del polvo al pobre, y al necesitado alza del estiércol,"
+  },
+  {
+   "versiculo": 8,
+   "texto": "Para hacerlos sentar con los príncipes, con los príncipes de su pueblo."
+  },
+  {
+   "versiculo": 9,
+   "texto": "El hace habitar en familia a la estéril, gozosa en ser madre de hijos. Aleluya."
+  }
+ ]
+}

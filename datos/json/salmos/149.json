@@ -1,0 +1,44 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 149,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/149",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Aleluya. Cantad a Jehová canción nueva; su alabanza sea en la congregación de los santos."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Alégrese Israel en su Hacedor; los hijos de Sión se gocen en su Rey."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Alaben su nombre con corro; con adufe y arpa a él canten."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Porque Jehová toma contentamiento con su pueblo; hermoseará a los humildes con salvación."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Gozarse han los píos con gloria; cantarán sobre sus camas."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Ensalzamientos de Dios modularán en sus gargantas, y espadas de dos filos habrá en sus manos;"
+  },
+  {
+   "versiculo": 7,
+   "texto": "Para hacer venganza de las gentes, y castigo en los pueblos;"
+  },
+  {
+   "versiculo": 8,
+   "texto": "Para aprisionar sus reyes en grilletes, y sus nobles con cadenas de hierro;"
+  },
+  {
+   "versiculo": 9,
+   "texto": "Para ejecutar en ellos el juicio escrito; gloria será esta para todos sus santos. Aleluya."
+  }
+ ]
+}

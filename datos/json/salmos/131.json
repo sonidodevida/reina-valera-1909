@@ -1,0 +1,20 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 131,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/131",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Cántico gradual; de David. Jehová, no se ha envanecido mi corazón, ni mis ojos se enaltecieron; ni anduve en grandezas, ni en cosas para mí demasiado sublimes."
+  },
+  {
+   "versiculo": 2,
+   "texto": "En verdad que me he comportado y he acallado mi alma, como un niño destetado de su madre; como un niño destetado está mi alma."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Espera, oh Israel, en Jehová desde ahora y para siempre."
+  }
+ ]
+}

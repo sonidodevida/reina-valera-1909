@@ -1,0 +1,36 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 11,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/11",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Al Músico principal; Salmo de David. En Jehová he confiado; ¿cómo decís a mi alma; Escapa al monte cual ave?"
+  },
+  {
+   "versiculo": 2,
+   "texto": "Porque he aquí, los malos flecharon el arco, apercibieron sus flechas sobre la cuerda, para asaetear en oculto a los rectos de corazón."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Si fueren destruídos los fundamentos, ¿qué ha de hacer el justo?"
+  },
+  {
+   "versiculo": 4,
+   "texto": "Jehová en el templo de su santidad; la silla de Jehová está en el cielo; sus ojos ven, sus párpados examinan a los hijos de los hombres."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Jehová prueba al justo; sin embargo al malo y al que ama la violencia, su alma aborrece."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Sobre los malos lloverá lazos; fuego y azufre, con vientos de torbellinos, será la porción del cáliz de ellos."
+  },
+  {
+   "versiculo": 7,
+   "texto": "Porque el justo Jehová ama la justicia; al recto mirará su rostro."
+  }
+ ]
+}

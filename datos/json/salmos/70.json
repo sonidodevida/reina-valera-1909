@@ -1,0 +1,28 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 70,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/70",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Al Músico principal; Salmo de David, para conmemorar. Oh Dios, acude a librarme; apresúrate, oh Dios, a socorrerme."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Sean avergonzados y confusos los que buscan mi vida; sean vueltos atrás y avergonzados los que mi mal desean."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Sean vueltos, en pago de su deshonra hecha, los que dicen: ¡Ah! ¡ah!"
+  },
+  {
+   "versiculo": 4,
+   "texto": "Gócense y alégrense en ti todos los que te buscan; y digan siempre los que aman tu salvación; Engrandecido sea Dios."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Yo estoy afligido y necesitado; apresúrate a mí, oh Dios; ayuda mía y mi libertador eres tú; oh Jehová, no te detengas."
+  }
+ ]
+}

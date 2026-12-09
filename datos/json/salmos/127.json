@@ -1,0 +1,28 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 127,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/127",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Cántico gradual; para Salomón. Si Jehová no edificare la casa, en vano trabajan los que la edifican; si Jehová no guardare la ciudad, en vano vela la guarda."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Por demás os es el madrugar a levantaros, el veniros tarde a reposar, el comer pan de dolores; pues que a su amado dará Dios el sueño."
+  },
+  {
+   "versiculo": 3,
+   "texto": "He aquí, heredad de Jehová son los hijos; cosa de estima el fruto del vientre."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Como flechas en mano del valiente, así son los hijos habidos en la juventud."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Bienaventurado el hombre que llenó su carcaj de ellos; no será avergonzado cuando hablare con los enemigos en la puerta."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "libro": "1 Juan",
+ "id": "1JN",
+ "capitulo": 1,
+ "escuchar": "https://sonidodevida.com/biblia/1-juan/1",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Lo que era desde el principio, lo que hemos oído, lo que hemos visto con nuestros ojos, lo que hemos mirado, y palparon nuestras manos tocante al Verbo de vida;"
+  },
+  {
+   "versiculo": 2,
+   "texto": "(Porque la vida fue manifestada, y vimos, y testificamos, y os anunciamos aquella vida eterna, la cual estaba con el Padre, y nos ha aparecido;)"
+  },
+  {
+   "versiculo": 3,
+   "texto": "Lo que hemos visto y oído, eso os anunciamos, para que también vosotros tengáis comunión con nosotros; y nuestra comunión verdaderamente es con el Padre, y con su Hijo Jesucristo."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Y estas cosas os escribimos, para que vuestro gozo sea cumplido."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Y este es el mensaje que oímos de él, y os anunciamos; Que Dios es luz, y en él no hay ningunas tinieblas."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Si nosotros dijéremos que tenemos comunión con él, y andamos en tinieblas, mentimos, y no hacemos la verdad;"
+  },
+  {
+   "versiculo": 7,
+   "texto": "Pero si andamos en luz, como él está en luz, tenemos comunión entre nosotros, y la sangre de Jesucristo su Hijo nos limpia de todo pecado."
+  },
+  {
+   "versiculo": 8,
+   "texto": "Si dijéremos que no tenemos pecado, nos engañamos a nosotros mismos, y no hay verdad en nosotros."
+  },
+  {
+   "versiculo": 9,
+   "texto": "Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad."
+  },
+  {
+   "versiculo": 10,
+   "texto": "Si dijéremos que no hemos pecado, lo hacemos a él mentiroso, y su palabra no está en nosotros."
+  }
+ ]
+}

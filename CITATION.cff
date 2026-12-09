@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Si usas esta edición, cítala así."
+type: dataset
+title: "Reina-Valera 1909 · edición Sonido de Vida (RV-SDV)"
+abstract: "La Biblia Reina-Valera 1909 con ortografía actual, sin errores de escaneo y con cada cambio frente al texto de 1909 documentado. En JSON, CSV y SQLite."
+authors:
+  - given-names: "Adrián"
+    family-names: "Zax"
+  - name: "Sonido de Vida"
+    website: "https://sonidodevida.com"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: CC-BY-4.0
+url: "https://sonidodevida.com"
+repository-code: "https://github.com/sonidodevida/reina-valera-1909"
+keywords:
+  - biblia
+  - bible
+  - reina-valera
+  - "1909"
+  - español
+  - spanish
+  - open-data

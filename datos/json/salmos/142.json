@@ -1,0 +1,36 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 142,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/142",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Masquil de David; Oración que hizo cuando estaba en la cueva. Con mi voz clamaré a Jehová, con mi voz pediré a Jehová misericordia."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Delante de él derramaré mi querella; delante de él denunciaré mi angustia."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Cuando mi Espíritu se angustiaba dentro de mí, tú conociste mi senda. En el camino en que andaba, me escondieron lazo."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Miraba a la mano derecha, y observaba; pero no había quien me conociese; no tuve refugio, no había quien volviese por mi vida."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Clamé a ti, oh Jehová, dije; Tú eres mi esperanza, y mi porción en la tierra de los vivientes."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Escucha mi clamor, que estoy muy afligido; líbrame de los que me persiguen, porque son más fuertes que yo."
+  },
+  {
+   "versiculo": 7,
+   "texto": "Saca mi alma de la cárcel para que alabe tu nombre; Me rodearán los justos, porque tú me serás propicio."
+  }
+ ]
+}

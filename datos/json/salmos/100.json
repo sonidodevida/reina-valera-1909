@@ -1,0 +1,28 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 100,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/100",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Salmo de alabanza. Cantad alegres a Dios, habitantes de toda la tierra."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Servid a Jehová con alegría; venid ante su acatamiento con regocijo."
+  },
+  {
+   "versiculo": 3,
+   "texto": "Reconoced que Jehová él es Dios; él nos hizo, y no nosotros a nosotros mismos; pueblo suyo somos, y ovejas de su prado."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Entrad por sus puertas con reconocimiento, por sus atrios con alabanza; alabadle, bendecid su nombre."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Porque Jehová es bueno; para siempre es su misericordia, y su verdad por todas las generaciones."
+  }
+ ]
+}

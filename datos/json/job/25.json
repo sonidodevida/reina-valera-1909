@@ -1,0 +1,32 @@
+{
+ "libro": "Job",
+ "id": "JOB",
+ "capitulo": 25,
+ "escuchar": "https://sonidodevida.com/biblia/job/25",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Y respondió Bildad Suhita, y dijo:"
+  },
+  {
+   "versiculo": 2,
+   "texto": "El señorío y el temor están con él; él hace paz en sus alturas."
+  },
+  {
+   "versiculo": 3,
+   "texto": "¿Tienen sus ejércitos número? ¿y sobre quién no está su luz?"
+  },
+  {
+   "versiculo": 4,
+   "texto": "¿Cómo pues se justificará el hombre con Dios? ¿y cómo será limpio el que nace de mujer?"
+  },
+  {
+   "versiculo": 5,
+   "texto": "He aquí que ni aun la misma luna será resplandeciente, ni las estrellas son limpias delante de sus ojos;"
+  },
+  {
+   "versiculo": 6,
+   "texto": "¿Cuánto menos el hombre que es un gusano, y el hijo de hombre, también gusano?"
+  }
+ ]
+}

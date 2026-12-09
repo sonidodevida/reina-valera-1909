@@ -1,0 +1,40 @@
+{
+ "libro": "Salmos",
+ "id": "PSA",
+ "capitulo": 138,
+ "escuchar": "https://sonidodevida.com/biblia/salmos/138",
+ "versiculos": [
+  {
+   "versiculo": 1,
+   "texto": "Salmo de David. Te alabaré con todo mi corazón; delante de los dioses te cantaré salmos."
+  },
+  {
+   "versiculo": 2,
+   "texto": "Encorvaréme al templo de tu santuario, y alabaré tu nombre por tu misericordia y tu verdad; porque has hecho magnífico tu nombre, y tu dicho sobre todas las cosas."
+  },
+  {
+   "versiculo": 3,
+   "texto": "En el día que clamé, me respondiste; me fortaleciste el alma."
+  },
+  {
+   "versiculo": 4,
+   "texto": "Te confesarán, oh Jehová, todos los reyes de la tierra, cuando habrán oído los dichos de tu boca."
+  },
+  {
+   "versiculo": 5,
+   "texto": "Y cantarán de los caminos de Jehová; que la gloria de Jehová es grande."
+  },
+  {
+   "versiculo": 6,
+   "texto": "Porque el alto Jehová atiende al humilde; pero al arrogante mira de lejos."
+  },
+  {
+   "versiculo": 7,
+   "texto": "Si anduviere yo en medio de la angustia, tú me vivificarás; contra la ira de mis enemigos extenderás tu mano, y salvaráme tu diestra."
+  },
+  {
+   "versiculo": 8,
+   "texto": "Jehová cumplirá por mí; tu misericordia, oh Jehová, es para siempre; no dejarás la obra de tus manos."
+  }
+ ]
+}
