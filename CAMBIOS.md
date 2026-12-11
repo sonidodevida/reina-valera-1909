@@ -1,5 +1,9 @@
 # Historial de versiones
 
+## 1.0.2 — 2026-12-11
+
+- 1 Timoteo 6:10: «el amor al dinero es la raíz de todos los males» (la 1909 dice «el amor del dinero»). Se lee mejor en el español de hoy y es como lo recuerda la mayoría de los lectores.
+
 ## 1.0.1 — 2026-12-10
 
 - 67 versículos tenían una mayúscula suelta en mitad de la frase, nacida al pasar a ortografía actual los verbos con pronombre pegado («ensañóse» → «Y Se enfureció»). Ahora van en minúscula («Y se enfureció», Génesis 4:5; «Y se corrompió», Génesis 6:11; «se ciñó», Juan 13:4…). Se mantienen las mayúsculas que abren una cita después de punto y coma («diciéndole; Te ruego»).

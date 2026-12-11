@@ -8,8 +8,8 @@ authors:
     family-names: "Zax"
   - name: "Sonido de Vida"
     website: "https://sonidodevida.com"
-version: "1.0.1"
-date-released: "2026-12-10"
+version: "1.0.2"
+date-released: "2026-12-11"
 license: CC-BY-4.0
 url: "https://sonidodevida.com"
 repository-code: "https://github.com/sonidodevida/reina-valera-1909"
