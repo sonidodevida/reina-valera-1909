@@ -1,5 +1,9 @@
 # Historial de versiones
 
+## 1.0.3 — 2026-12-12
+
+- Juan 12:5: «trescientos denarios» (la 1909 dice «trescientos dineros»). El denario era una moneda concreta, el jornal de un día; así lo dicen ya Marcos 14:5 y el resto del Nuevo Testamento en esta edición.
+
 ## 1.0.2 — 2026-12-11
 
 - 1 Timoteo 6:10: «el amor al dinero es la raíz de todos los males» (la 1909 dice «el amor del dinero»). Se lee mejor en el español de hoy y es como lo recuerda la mayoría de los lectores.
