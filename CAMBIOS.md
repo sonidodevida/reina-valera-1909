@@ -1,5 +1,11 @@
 # Historial de versiones
 
+## 1.0.4 — 2026-12-20
+
+- La conjunción «y» pasa a «e» delante de palabra que empieza por sonido «i» (i-, hi-), como pide la ortografía actual: «e hizo» (Génesis 8:1), «e hicieron» (Éxodo 7:10), «hijos e hijas», «e hirió»… 348 versículos. La 1909 escribía «é»; al pasar a ortografía actual se había puesto «y» por error. Gracias a un lector que nos lo avisó.
+- Levítico 21:19: «U hombre en el cual hubiere quebradura de pie» (antes «O hombre»), por la misma regla con «o» delante de sonido «o».
+- Como «é» → «e» ya no cuenta como cambio de texto, `original/cambios.tsv` documenta ahora 10 694 diferencias con la 1909 (antes 11 031).
+
 ## 1.0.3 — 2026-12-12
 
 - Juan 12:5: «trescientos denarios» (la 1909 dice «trescientos dineros»). El denario era una moneda concreta, el jornal de un día; así lo dicen ya Marcos 14:5 y el resto del Nuevo Testamento en esta edición.

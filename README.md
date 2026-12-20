@@ -14,7 +14,7 @@ Edición de **Adrián Zax** para **[Sonido de Vida](https://sonidodevida.com/?ut
 - **Ortografía actual.** La 1909 original escribe «fué», «á», «crió», «díjole». Aquí se lee como hoy: «fue», «a», «creó», «le dijo».
 - **Completa y bien numerada.** 66 libros, 1 189 capítulos y 31 092 versículos. Ninguno vacío, ninguno pegado a otro y ninguno partido. Job 38 y 40 están completos.
 - **Limpia de errores de escaneo.** Sin primeras palabras en MAYÚSCULAS heredadas de la letra capitular («EN el principio»), sin pronombres partidos («Júrame lo») y sin dobles espacios.
-- **Cada cambio documentado.** Las 11 031 diferencias con el texto de 1909 están en [`original/cambios.tsv`](original/cambios.tsv), cada una con su cita. El revisor [`herramientas/revisar.py`](herramientas/revisar.py) comprueba que no haya ninguna sin documentar.
+- **Cada cambio documentado.** Las 10 694 diferencias con el texto de 1909 están en [`original/cambios.tsv`](original/cambios.tsv), cada una con su cita. El revisor [`herramientas/revisar.py`](herramientas/revisar.py) comprueba que no haya ninguna sin documentar.
 - **Cada versículo enlaza a su audio.** Todos los datos llevan el campo `escuchar`, que apunta al capítulo en sonidodevida.com.
 
 ## Formatos
@@ -76,7 +76,7 @@ Abre un *Issue* con la cita, lo que dice y lo que debería decir. Más detalles 
 
 ### In English
 
-**Reina-Valera 1909, Sonido de Vida edition (RV-SDV)**: the public-domain Spanish Reina-Valera 1909 Bible with modern spelling and scanning errors fixed. Every one of its 11,031 changes from the 1909 text is documented. It comes complete (66 books, 31,092 verses) as JSON, CSV and SQLite with full-text search. Licensed **CC BY 4.0**: free to use, including commercially, with visible attribution and a link to [sonidodevida.com](https://sonidodevida.com).
+**Reina-Valera 1909, Sonido de Vida edition (RV-SDV)**: the public-domain Spanish Reina-Valera 1909 Bible with modern spelling and scanning errors fixed. Every one of its 10,694 changes from the 1909 text is documented. It comes complete (66 books, 31,092 verses) as JSON, CSV and SQLite with full-text search. Licensed **CC BY 4.0**: free to use, including commercially, with visible attribution and a link to [sonidodevida.com](https://sonidodevida.com).
 
 ---
 
