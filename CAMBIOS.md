@@ -1,10 +1,16 @@
 # Historial de versiones
 
+## 1.0.5 — 2026-12-20
+
+- Al revés que en la 1.0.4: 38 versículos llevaban «e» donde la palabra siguiente ya no empieza por «i», porque al pasar a ortografía actual el pronombre se adelantó («é hízolo» → «y lo hizo»). Ahora dicen «y»: «Y lo hizo así Noé» (Génesis 6:22), «y se inclinó» (Génesis 18:2), «y ultrajado» (Lucas 18:32)…
+- «e Hilcías» en 1 Crónicas 6:13 y Nehemías 8:4 (antes «y Hilcías»).
+- `original/cambios.tsv`: 10 691 diferencias con la 1909.
+
 ## 1.0.4 — 2026-12-20
 
 - La conjunción «y» pasa a «e» delante de palabra que empieza por sonido «i» (i-, hi-), como pide la ortografía actual: «e hizo» (Génesis 8:1), «e hicieron» (Éxodo 7:10), «hijos e hijas», «e hirió»… 348 versículos. La 1909 escribía «é»; al pasar a ortografía actual se había puesto «y» por error. Gracias a un lector que nos lo avisó.
 - Levítico 21:19: «U hombre en el cual hubiere quebradura de pie» (antes «O hombre»), por la misma regla con «o» delante de sonido «o».
-- Como «é» → «e» ya no cuenta como cambio de texto, `original/cambios.tsv` documenta ahora 10 694 diferencias con la 1909 (antes 11 031).
+- Como «é» → «e» ya no cuenta como cambio de texto, `original/cambios.tsv` documentaba entonces 10 694 diferencias con la 1909 (antes 11 031).
 
 ## 1.0.3 — 2026-12-12
 

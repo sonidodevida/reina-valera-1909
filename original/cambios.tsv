@@ -277,7 +277,7 @@ cita	RV1909	bible.js
 1 Cronicas 19:4	cortóles	les cortó
 1 Cronicas 19:4	despachólos	los despachó
 1 Cronicas 19:4	rapólos	los rapó
-1 Cronicas 19:5	hízoles	les hizo
+1 Cronicas 19:5	e hízoles	y les hizo
 1 Cronicas 19:5	varones	hombres
 1 Cronicas 19:6	maacha	maaca
 1 Cronicas 19:7	maacha	maaca
@@ -471,7 +471,6 @@ cita	RV1909	bible.js
 1 Cronicas 5:7	zacharías	zacarías
 1 Cronicas 6:11	achitob	ahitob
 1 Cronicas 6:12	achitob	ahitob
-1 Cronicas 6:13	é	y
 1 Cronicas 6:25	achimoth	ahimot
 1 Cronicas 6:26	sophai	sofai
 1 Cronicas 6:36	sophonías	sofonías
@@ -827,12 +826,12 @@ cita	RV1909	bible.js
 1 Reyes 1:44	nathán	natán
 1 Reyes 1:45	nathán	natán
 1 Reyes 1:49	fuése	fuese
-1 Reyes 1:5	hízose	se hizo
+1 Reyes 1:5	e hízose	y se hizo
 1 Reyes 1:50	fuése	fuese
 1 Reyes 1:50	levantóse	se levantó
 1 Reyes 1:50	mas	pero
 1 Reyes 1:52	mas	pero
-1 Reyes 1:53	inclinóse	se inclinó
+1 Reyes 1:53	é inclinóse	y se inclinó
 1 Reyes 1:8	mas	pero
 1 Reyes 1:8	nathán	natán
 1 Reyes 1:8	semei	simei
@@ -942,7 +941,7 @@ cita	RV1909	bible.js
 1 Reyes 22:9	micheas	michêas
 1 Reyes 22:9	presto	pronto
 1 Reyes 2:15	mas	pero
-1 Reyes 2:19	inclinóse	se inclinó
+1 Reyes 2:19	é inclinóse	y se inclinó
 1 Reyes 2:2	varón	hombre
 1 Reyes 2:26	mas	pero
 1 Reyes 2:28	asióse	se asió
@@ -1223,7 +1222,7 @@ cita	RV1909	bible.js
 1 Samuel 20:39	empero	sin embargo
 1 Samuel 20:39	negocio	asunto
 1 Samuel 20:40	díjole	le dijo
-1 Samuel 20:41	inclinóse	se inclinó
+1 Samuel 20:41	é inclinóse	y se inclinó
 1 Samuel 20:42	fuése	fuese
 1 Samuel 20:42	simiente	semilla
 1 Samuel 20:5	mas	pero
@@ -1367,7 +1366,7 @@ cita	RV1909	bible.js
 1 Samuel 30:13	díjole	le dijo
 1 Samuel 30:15	díjole	le dijo
 1 Samuel 30:16	haz	superficie
-1 Samuel 30:17	hiriólos	los hirió
+1 Samuel 30:17	e hiriólos	y los hirió
 1 Samuel 30:17	mancebos	jóvenes
 1 Samuel 30:2	mas	pero
 1 Samuel 30:23	caterva	multitud
@@ -1621,7 +1620,7 @@ cita	RV1909	bible.js
 2 Cronicas 11:21	mas	pero
 2 Cronicas 11:22	maacha	maaca
 2 Cronicas 11:23	dióles vituallas	les dio provisiones
-2 Cronicas 11:23	hízole	le hizo
+2 Cronicas 11:23	e hízole	y le hizo
 2 Cronicas 11:4	negocio	asunto
 2 Cronicas 11:7	socho	soco
 2 Cronicas 11:8	ziph	zif
@@ -2442,8 +2441,8 @@ cita	RV1909	bible.js
 2 Reyes 4:35	tendióse	tendiose
 2 Reyes 4:36	díjole	le dijo
 2 Reyes 4:37	echóse	se echó
-2 Reyes 4:37	inclinóse	se inclinó
 2 Reyes 4:37	salióse	se salió
+2 Reyes 4:37	é inclinóse	y se inclinó
 2 Reyes 4:39	cortólas	las cortó
 2 Reyes 4:40	echóse	se echó
 2 Reyes 4:40	varón	hombre
@@ -2488,7 +2487,7 @@ cita	RV1909	bible.js
 2 Reyes 6:13	fuéle	fuele
 2 Reyes 6:15	varón	hombre
 2 Reyes 6:17	ruégote	te ruego
-2 Reyes 6:18	hiriólos	los hirió
+2 Reyes 6:18	e hiriólos	y los hirió
 2 Reyes 6:18	ruégote	te ruego
 2 Reyes 6:19	guiólos	los guió
 2 Reyes 6:23	enviólos	enviolos
@@ -2697,7 +2696,7 @@ cita	RV1909	bible.js
 2 Samuel 18:15	mancebos	jóvenes
 2 Samuel 18:23	mas	pero
 2 Samuel 18:25	é hízolo	y lo hizo
-2 Samuel 18:28	inclinóse	se inclinó
+2 Samuel 18:28	e inclinóse	y se inclinó
 2 Samuel 18:29	mas	pero
 2 Samuel 18:3	mas	pero
 2 Samuel 18:30	paróse	se paró
@@ -2817,8 +2816,8 @@ cita	RV1909	bible.js
 2 Samuel 24:10	mas	pero
 2 Samuel 24:10	punzóle	le punzó
 2 Samuel 24:10	ruégote	te ruego
-2 Samuel 24:13	díjole	le dijo
-2 Samuel 24:13	intimóle	le intimó
+2 Samuel 24:13	díjole	le intimó y le dijo
+2 Samuel 24:13	é intimóle	
 2 Samuel 24:14	miseraciones	misericordias
 2 Samuel 24:17	ruégote	te ruego
 2 Samuel 24:18	díjole	le dijo
@@ -3226,7 +3225,7 @@ Daniel 9:14	trájolo	lo trajo
 Daniel 9:16	oprobio	vergüenza
 Daniel 9:18	miseraciones	misericordias
 Daniel 9:21	varón	hombre
-Daniel 9:22	hízome	me hizo
+Daniel 9:22	e hízome	y me hizo
 Daniel 9:23	varón	hombre
 Daniel 9:24	prevaricación	transgresión
 Deuteronomio 10:11	díjome	me dijo
@@ -3324,7 +3323,7 @@ Deuteronomio 24:3	postrer	último
 Deuteronomio 24:4	amancillada	contaminada
 Deuteronomio 25:1	inicuo	malvado
 Deuteronomio 25:9	varón	hombre
-Deuteronomio 26:10	inclinarte has	te inclinarás
+Deuteronomio 26:10	é inclinarte has	y te inclinarás
 Deuteronomio 26:14	inmundicia	impureza
 Deuteronomio 26:19	loor	alabanza
 Deuteronomio 26:8	sacónos	nos sacó
@@ -3837,8 +3836,8 @@ Exodo 18:25	púsolos	los puso
 Exodo 18:25	varones	hombres
 Exodo 18:26	negocio	asunto
 Exodo 18:27	fuése	fuese
-Exodo 18:7	besólo	lo besó
-Exodo 18:7	inclinóse	se inclinó
+Exodo 18:7	besólo	se inclinó y lo besó
+Exodo 18:7	é inclinóse	
 Exodo 18:9	alegróse	se alegró
 Exodo 19:11	apercibidos	preparados
 Exodo 19:13	mas	pero
@@ -4019,7 +4018,7 @@ Exodo 37:4	cubriólas	las cubrió
 Exodo 37:7	hízolos	los hizo
 Exodo 38:18	recamado	bordado
 Exodo 38:2	cubriólo	lo cubrió
-Exodo 38:2	hízole	le hizo
+Exodo 38:2	e hízole	y le hizo
 Exodo 38:6	cubriólas	las cubrió
 Exodo 39:15	racional	pectoral
 Exodo 39:16	racional	pectoral
@@ -4271,8 +4270,8 @@ Ezequiel 37:1	sacóme	me sacó
 Ezequiel 37:11	díjome	me dijo
 Ezequiel 37:16	ephraim	efraín
 Ezequiel 37:19	ephraim	efraín
+Ezequiel 37:2	e hízome	y me hizo
 Ezequiel 37:2	haz	superficie
-Ezequiel 37:2	hízome	me hizo
 Ezequiel 37:3	díjome	me dijo
 Ezequiel 37:4	díjome	me dijo
 Ezequiel 37:8	mas	pero
@@ -4601,8 +4600,8 @@ Genesis 17:9	simiente	semilla
 Genesis 18:1	aparecióle	le apareció
 Genesis 18:12	rióse	se rió
 Genesis 18:16	varones	hombres
-Genesis 18:2	inclinóse	se inclinó
 Genesis 18:2	varones	hombres
+Genesis 18:2	é inclinóse	y se inclinó
 Genesis 18:21	saberlo he	lo sabré
 Genesis 18:22	mas	pero
 Genesis 18:22	varones	hombres
@@ -4615,8 +4614,8 @@ Genesis 18:7	diólo	lo dio
 Genesis 18:7	dióse	se dio
 Genesis 18:7	priesa	prisa
 Genesis 18:8	púsolo	lo puso
-Genesis 19:1	inclinóse	se inclinó
 Genesis 19:1	levantóse	se levantó
+Genesis 19:1	é inclinóse	y se inclinó
 Genesis 19:10	varones	hombres
 Genesis 19:11	mas	pero
 Genesis 19:12	sáca lo	sácalo
@@ -4686,7 +4685,7 @@ Genesis 22:9	púsole	le puso
 Genesis 23:13	ruégote	te ruego
 Genesis 23:3	levantóse	se levantó
 Genesis 23:5	dijéronle	le dijeron
-Genesis 23:7	inclinóse	se inclinó
+Genesis 23:7	é inclinóse	y se inclinó
 Genesis 24:10	fuése	fuese
 Genesis 24:10	nachor	nacor
 Genesis 24:11	mozas	doncellas
@@ -4740,7 +4739,7 @@ Genesis 26:3	simiente	semilla
 Genesis 26:33	llamólo	lo llamó
 Genesis 26:4	simiente	semilla
 Genesis 27:1	díjole	le dijo
-Genesis 27:16	hízole	le hizo
+Genesis 27:16	e hízole	y le hizo
 Genesis 27:20	presto	pronto
 Genesis 27:22	llegóse	se llegó
 Genesis 27:22	mas	pero
@@ -4864,7 +4863,7 @@ Genesis 33:19	sichem	sichêm
 Genesis 33:2	postreros	últimos
 Genesis 33:2	rachel	rachêl
 Genesis 33:20	llamóle	le llamó
-Genesis 33:3	inclinóse	se inclinó
+Genesis 33:3	é inclinóse	y se inclinó
 Genesis 33:4	abrazóle	le abrazó
 Genesis 33:4	echóse	se echó
 Genesis 33:7	llegóse	se llegó
@@ -5010,7 +5009,7 @@ Genesis 41:34	hartura	abundancia
 Genesis 41:37	negocio	asunto
 Genesis 41:42	púsolo	lo puso
 Genesis 41:42	é hízole	y le hizo
-Genesis 41:43	hízolo	lo hizo
+Genesis 41:43	e hízolo	y lo hizo
 Genesis 41:43	púsole	le puso
 Genesis 41:45	dióle	le dio
 Genesis 41:45	potipherah	potifera
@@ -5104,7 +5103,7 @@ Genesis 47:30	llevarme has	me llevarás
 Genesis 47:30	mas	pero
 Genesis 48:1	ephraim	efraín
 Genesis 48:11	simiente	semilla
-Genesis 48:12	inclinóse	se inclinó
+Genesis 48:12	é inclinóse	y se inclinó
 Genesis 48:13	ephraim	efraín
 Genesis 48:13	tomólos	los tomó
 Genesis 48:13	é hízoles	y les hizo
@@ -5173,7 +5172,7 @@ Genesis 6:11	corrompióse	se corrompió
 Genesis 6:14	aposentos	habitaciones
 Genesis 6:18	mas	pero
 Genesis 6:21	vianda	comida
-Genesis 6:22	hízolo	lo hizo
+Genesis 6:22	e hízolo	y lo hizo
 Genesis 6:3	mas	pero
 Genesis 6:4	varones	hombres
 Genesis 6:6	arrepintióse	se arrepintió
@@ -5672,7 +5671,7 @@ Isaias 1:12	hollar	pisotear
 Isaias 1:21	mas	pero
 Isaias 1:23	prevaricadores	transgresores
 Isaias 1:28	mas	pero
-Isaias 20:2	hízolo	lo hizo
+Isaias 20:2	e hízolo	y lo hizo
 Isaias 21:2	prevaricador prevarica	transgresor transgrede
 Isaias 21:4	pasmóse	se pasmó
 Isaias 22:12	endechas	lamentos
@@ -6903,7 +6902,7 @@ Josue 10:34	lachis	laquis
 Josue 10:35	lachis	laquis
 Josue 10:38	combatióla	la combatió
 Josue 10:39	tomóla	la tomó
-Josue 10:41	hiriólos	los hirió
+Josue 10:41	e hiriólos	y los hirió
 Josue 10:43	tornóse	se tornó
 Josue 10:5	lachis	laquis
 Josue 11:12	aquestos	estos
@@ -7325,8 +7324,8 @@ Juan 2:18	dijéronle	le dijeron
 Juan 2:19	díjoles	les dijo
 Juan 2:21	mas	pero
 Juan 2:24	mas	pero
+Juan 2:7	e hinchiéronlas	y las llenaron
 Juan 2:7	henchid	llenad
-Juan 2:7	hinchiéronlas	las llenaron
 Juan 2:8	presentáron le	presentáronle
 Juan 2:9	mas	pero
 Juan 3:10	díjole	le dijo
@@ -7536,8 +7535,8 @@ Jueces 15:19	reanimóse	se reanimó
 Jueces 15:2	mas	pero
 Jueces 15:6	fuéles	fueles
 Jueces 15:7	mas	pero
+Jueces 15:8	e hiriólos	y los hirió
 Jueces 15:8	fijóse	se fijó
-Jueces 15:8	hiriólos	los hirió
 Jueces 16:12	atóle	le ató
 Jueces 16:12	díjole	le dijo
 Jueces 16:12	mas	pero
@@ -8235,8 +8234,7 @@ Lucas 17:29	mas	pero
 Lucas 18:13	mas	pero
 Lucas 18:16	mas	pero
 Lucas 18:18	preguntóle	le preguntó
-Lucas 18:32	escarnecido	burlado
-Lucas 18:32	injuriado	ultrajado
+Lucas 18:32	escarnecido é injuriado	burlado y ultrajado
 Lucas 18:33	mas	pero
 Lucas 18:37	dijéronle	le dijeron
 Lucas 18:39	mas	pero
@@ -9018,7 +9016,6 @@ Nehemias 8:10	díjoles	les dijo
 Nehemias 8:16	ephraim	efraín
 Nehemias 8:4	malchias	malquías
 Nehemias 8:4	zacharías	zacarías
-Nehemias 8:4	é	y
 Nehemias 9:14	notificásteles	les notificaste
 Nehemias 9:16	mas	pero
 Nehemias 9:17	empero	sin embargo
@@ -9111,7 +9108,7 @@ Numeros 16:46	presto	pronto
 Numeros 16:48	púsose	se puso
 Numeros 16:49	negocio	asunto
 Numeros 16:7	varón	hombre
-Numeros 17:11	hízolo	lo hizo
+Numeros 17:11	e hízolo	y lo hizo
 Numeros 17:5	varón	hombre
 Numeros 18:10	varón	hombre
 Numeros 18:15	inmundo	impuro
@@ -9163,7 +9160,7 @@ Numeros 20:16	sacónos	nos sacó
 Numeros 20:21	apartóse	se apartó
 Numeros 20:28	vistiólos	los vistió
 Numeros 21:23	mas	pero
-Numeros 21:24	hirióle	le hirió
+Numeros 21:24	e hirióle	y le hirió
 Numeros 21:29	chemos	chêmos
 Numeros 21:3	destruyólos	los destruyó
 Numeros 21:30	mas	pero
@@ -9192,7 +9189,7 @@ Numeros 22:29	al asna	a la burra
 Numeros 22:3	angustióse	se angustió
 Numeros 22:30	asna	burra
 Numeros 22:30	el asna	la burra
-Numeros 22:31	inclinóse	se inclinó
+Numeros 22:31	é inclinóse	y se inclinó
 Numeros 22:32	asna	burra
 Numeros 22:33	el asna	la burra
 Numeros 22:34	mas	pero
@@ -9231,7 +9228,7 @@ Numeros 25:12	di les	diles
 Numeros 25:13	simiente	semilla
 Numeros 25:14	varón	hombre
 Numeros 25:18	negocio	asunto
-Numeros 25:2	inclinóse	se inclinó
+Numeros 25:2	é inclinóse	y se inclinó
 Numeros 25:3	allegóse	se allegó
 Numeros 25:6	varón	hombre
 Numeros 25:7	levantóse	se levantó
@@ -10307,7 +10304,7 @@ Salmos 25:5	salud	salvación
 Salmos 26:11	empero	sin embargo
 Salmos 27:9	salud	salvación
 Salmos 29:10	asentóse	se asentó
-Salmos 29:6	hízolos	los hizo
+Salmos 29:6	e hízolos	y los hizo
 Salmos 2:6	empero	sin embargo
 Salmos 2:9	quebrantarlos has	los quebrantarás
 Salmos 30:1	glorificarte he	te glorificaré
@@ -10363,11 +10360,11 @@ Salmos 39:8	escarnio	burla
 Salmos 3:2	salud	salvación
 Salmos 3:3	mas	pero
 Salmos 3:8	salud	salvación
-Salmos 40:1	inclinóse	se inclinó
+Salmos 40:1	é inclinóse	y se inclinó
 Salmos 40:12	hanme	me han
 Salmos 40:15	afrenta	deshonra
 Salmos 40:16	salud	salvación
-Salmos 40:2	hízome	me hizo
+Salmos 40:2	e hízome	y me hizo
 Salmos 41:10	mas	pero
 Salmos 41:6	hablába la	hablábala
 Salmos 41:6	ver me	verme
@@ -10490,13 +10487,13 @@ Salmos 78:13	é hízolos	y los hizo
 Salmos 78:14	llevólos	los llevó
 Salmos 78:15	dióles	les dio
 Salmos 78:17	empero	sin embargo
-Salmos 78:21	encendióse	se encendió
-Salmos 78:21	indignóse	se indignó
+Salmos 78:21	encendióse	se indignó y se encendió
+Salmos 78:21	é indignóse	
 Salmos 78:22	salud	salvación
 Salmos 78:24	dióles	les dio
 Salmos 78:25	envióles	envioles
 Salmos 78:25	hartura	abundancia
-Salmos 78:28	hízolas	las hizo
+Salmos 78:28	e hízolas	y las hizo
 Salmos 78:30	vianda	comida
 Salmos 78:34	solícitos	diligentes
 Salmos 78:36	mas	pero
