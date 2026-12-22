@@ -1,5 +1,13 @@
 # Historial de versiones
 
+## 1.0.6 — 2026-12-21
+
+- «Espíritu» iba siempre con mayúscula por un reemplazo automático. Ahora va con mayúscula cuando es el Espíritu de Dios (316 veces) y con minúscula en el resto (337): «mi espíritu se alegró» (Lucas 1:47), «el espíritu del anticristo» (1 Juan 4:3), «el espíritu ni tiene carne ni huesos» (Lucas 24:39)…
+- Juan 6:37: «no le echo fuera» (antes «hecho»).
+- Nombres propios que el paso a ortografía actual había cambiado por error: «Mas» (Génesis 10:23), «Asur» (Génesis 10:22 y 1 Crónicas 1:17) y la ciudad de «Adam» (Josué 3:16).
+- Erratas sueltas: Josué 16:1, Isaías 40:13 y Hechos 1:8; y mayúsculas en 2 Crónicas 15:1, 2 Reyes 9:31 y 23:36, Ester 5:10 y Hechos 5:29.
+- `original/cambios.tsv`: 10 693 diferencias con la 1909.
+
 ## 1.0.5 — 2026-12-20
 
 - Al revés que en la 1.0.4: 38 versículos llevaban «e» donde la palabra siguiente ya no empieza por «i», porque al pasar a ortografía actual el pronombre se adelantó («é hízolo» → «y lo hizo»). Ahora dicen «y»: «Y lo hizo así Noé» (Génesis 6:22), «y se inclinó» (Génesis 18:2), «y ultrajado» (Lucas 18:32)…

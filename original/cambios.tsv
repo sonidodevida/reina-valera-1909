@@ -285,7 +285,7 @@ cita	RV1909	bible.js
 1 Cronicas 1:10	chus	cus
 1 Cronicas 1:11	nephtuim	neftuim
 1 Cronicas 1:12	caphtoreos	caftoreos
-1 Cronicas 1:17	assur arphaxad	asiria arfaxad
+1 Cronicas 1:17	assur arphaxad	asur arfaxad
 1 Cronicas 1:18	arphaxad	arfaxad
 1 Cronicas 1:24	arphaxad	arfaxad
 1 Cronicas 1:26	nachor	nacor
@@ -4506,8 +4506,7 @@ Genesis 10:2	japhet	jafet
 Genesis 10:20	cham	cam
 Genesis 10:21	japhet	jafet
 Genesis 10:22	arphaxad	arfaxad
-Genesis 10:22	assur	asiria
-Genesis 10:23	mas	pero
+Genesis 10:22	assur	asur
 Genesis 10:24	arphaxad	arfaxad
 Genesis 10:30	sephar	sefar
 Genesis 10:6	cham	cam
@@ -5426,6 +5425,7 @@ Hechos 1:16	varones	hombres
 Hechos 1:3	hablándo les	hablándoles
 Hechos 1:5	mas	pero
 Hechos 1:8	mas	pero
+Hechos 1:8	sereís	seréis
 Hechos 1:9	viéndo lo	viéndolo
 Hechos 20:10	derribóse	se derribó
 Hechos 20:15	chio	quío
@@ -5798,6 +5798,7 @@ Isaias 39:8	ezechias	ezequías
 Isaias 3:18	atavío	adorno
 Isaias 3:20	atavíos	adornos
 Isaias 3:25	varones	hombres
+Isaias 40:13	aconsejo	aconsejó
 Isaias 40:26	crió	creó
 Isaias 40:28	crió	creó
 Isaias 40:30	mancebos	jóvenes
@@ -6962,6 +6963,7 @@ Josue 15:63	mas	pero
 Josue 15:7	achor	acor
 Josue 15:9	chiriath	quiriath
 Josue 15:9	nephtoa	neftoa
+Josue 16:1	del	de
 Josue 16:10	ephraim	efraín
 Josue 16:3	japhlet	jaflet
 Josue 16:4	ephraim	efraín
@@ -7079,7 +7081,6 @@ Josue 2:6	mas	pero
 Josue 2:8	díjoles	les dijo
 Josue 2:8	mas	pero
 Josue 3:1	levantóse	se levantó
-Josue 3:16	adam	adán
 Josue 3:17	mas	pero
 Josue 3:4	empero	sin embargo
 Josue 3:7	aqueste	este
@@ -7379,6 +7380,7 @@ Juan 6:29	díjoles	les dijo
 Juan 6:32	mas	pero
 Juan 6:34	dijéronle	le dijeron
 Juan 6:36	mas	pero
+Juan 6:37	hecho	echo
 Juan 6:38	mas	pero
 Juan 6:43	díjoles	les dijo
 Juan 6:6	mas	pero
